@@ -1,1 +1,29 @@
-Sotware installation
+# Software installation
+
+**Software description**
+
+The application has been developed in C++ and using Ubuntu as the development target machine. The code has been implemented trying to avoid any dependency on the OS, but currently it has been only executed in such platform. 
+
+The core of the source code application does not have any dependency on any library, but the visual execution uses openGL as the graphic engine. Also it uses openMP to improve the performance of the application, so it is required to have it installed (main c++ compilers include it) to fully exploit the performance of the application.
+
+* Available architectures
+
+The list of architectures and OS that has been tested are:
+
+* Ubuntu 16.04
+
+As soon as it is tested in any other platform it will be included in the list included above.
+
+**Installation**
+
+First it is necessary to download the source code to any folder in your computer. To download it execute the steps included below:
+
+XXXXXXX
+
+Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. To compile the application just type make in that directory and the compilation process will start. 
+
+Once compiled, you will find a Delaunay executable in your folder. To check the compilation has been successfully please type this command:
+
+./Delaunay
+
+The installation process has finished at this point. Please, read the user documentation before use the software to fully understand how to use the application. There is a full documentation section that includes an [user manual](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual).
