@@ -12,7 +12,7 @@ The initial menu displays the following menu entries:
 * **Read parameters**: reads the parameters of the configuration file. If the user modifies any parameter of the configuration file it is necessary to click this option to update the application values.
 * **Quit**: exits the application.
 
-The "_Data set_" menu contains also other menu entries, that are described as follows:
+### Data set:
 
 * **Generate randomly**: generates a set of points distributed randomly in the canvas.
 * **Generate clusters**: generates the set of points grouped in clusters.
@@ -24,37 +24,37 @@ The "_Data set_" menu contains also other menu entries, that are described as fo
 
 As explained above, the list of options that a menu will display depends on the options selected before. All menu options are described below, indicating what data they depend on:
 
-Triangulation menu:
-* Star triangulation: It builds a star triangulation (INCLUDE LINK). PRE: set of points.
-* Delaunay triangulation: It builds the Delaunay triangulation using the incremental algorithm (INCLUDE LINK). PRE: set of points
+### Triangulation menu:
+* **Star triangulation**: It builds a star triangulation (INCLUDE LINK). PRE: set of points.
+* **Delaunay triangulation:** It builds the Delaunay triangulation using the incremental algorithm (INCLUDE LINK). PRE: set of points
 
-Figures menu:
+### Figures menu:
 
-* Convex hull: draws the set of points and its convex hull. PRE: triangulation computed.
-* Circumcentres: draws the triangles circumcentres.  PRE: triangulation computed.
-* Edges circles: for each edge it draws a circle whose centre is the edge middel point. PRE: triangulation computed.
-* Voronoi: draws the Voronoi diagram. PRE: Delaunay computed.
-* Closest to a given: locates the closest point of the set to an input point. PRE: Delaunay computed.
-* Two closest points: locates the two closest points of the set. PRE: Delaunay computed.
-* Locate face:
-* Triangulation path: draws the line between two input points and highlights the faces of the Delaunay triangulation visited by the line. PRE: Delaunay triangulation.
-* Filter edges: filter the edges whose length is lower than a given threshold. PRE: triangulation computed.
-* Gabriel: draws the Gabriel graph of the set of points. PRE: Voronoi diagram-
-* Voronoi path: draws the line between two input points and highlights the faces of the Voronoi diagram visited by the line. PRE: Voronoi diagram.
+* **Convex hull:** draws the set of points and its convex hull. PRE: triangulation computed.
+* **Circumcentres**: draws the triangles circumcentres.  PRE: triangulation computed.
+* **Edges circles**: for each edge it draws a circle whose centre is the edge middel point. PRE: triangulation computed.
+* **Voronoi**: draws the Voronoi diagram. PRE: Delaunay computed.
+* **Closest to a given:** locates the closest point of the set to an input point. PRE: Delaunay computed.
+* **Two closest points:** locates the two closest points of the set. PRE: Delaunay computed.
+* **Locate face:** locates the triangle of the Delaunay triangulation where a given point falls into. PRE: Delaunay triangulation.
+* **Triangulation path:** draws the line between two input points and highlights the faces of the Delaunay triangulation visited by the line. PRE: Delaunay triangulation.
+* **Filter edges**: filter the edges whose length is lower than a given threshold. PRE: triangulation computed.
+* **Gabriel**: draws the Gabriel graph of the set of points. PRE: Voronoi diagram-
+* **Voronoi path**: draws the line between two input points and highlights the faces of the Voronoi diagram visited by the line. PRE: Voronoi diagram.
 
-Export menu:
+### Export menu:
 
-Information menu: 
+### Information menu: 
 
 Displays information about the elements drawn in the canvas. The options in this menu are:
 
-* DCEL info: points, edges and faces identifiers. PRE: Delaunay triangulation.
-* DCEL info: points, edges and faces identifiers. PRE: Voronoi diagram.
+* **DCEL info: **points, edges and faces identifiers. PRE: Delaunay triangulation.
+* **DCEL info:** points, edges and faces identifiers. PRE: Voronoi diagram.
 
-Clear menu: 
+### Clear menu: 
 
 Clears all data from screen and resets the status (there is not set of points).
 
-Zoom menu: 
+### Zoom menu: 
 
 Not implemented yet. It zooms the square selected with the mouse.
