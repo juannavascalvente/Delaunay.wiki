@@ -31,7 +31,13 @@ Once executed this command you will find a `Delaunay` folder in the directory wh
 
 ### **Compilation**
 
-Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. To be able to compile the application just install the following software:
+Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. The software or tools required is listed below:
+
+* git
+* g++
+* openGL
+
+To install all required dependencies just executed the following commands (git was installed previously):
 
 ```
 sudo apt-get update
