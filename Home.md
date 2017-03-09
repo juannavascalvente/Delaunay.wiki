@@ -8,7 +8,7 @@ to reproduce those diagrams so the user can load it later on or use it in other 
 
 **Getting started**
 
-* Installation
+* [Installation](https://github.com/juannavascalvente/Delaunay/wiki/Installation)
 
 This section describes the platforms that has been tested to execute the application and the steps
 that must be taken to be able to compile and execute the application.
