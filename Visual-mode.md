@@ -17,10 +17,10 @@ The initial menu displays the following menu entries:
 * **Generate randomly**: generates a set of points distributed randomly in the canvas.
 * **Generate clusters**: generates the set of points grouped in clusters.
 * **Read points from flat file**: read points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
-* Read points from DCEL file:
-* Read DCEL:
-* Read Voronoi:
-* Read Gabriel:
+* Read points from DCEL file:PENDING
+* Read DCEL:PENDING
+* Read Voronoi:PENDING
+* Read Gabriel:PENDING
 
 As explained above, the list of options that a menu will display depends on the options selected before. All menu options are described below, indicating what data they depend on:
 
@@ -44,11 +44,13 @@ As explained above, the list of options that a menu will display depends on the 
 
 ### Export menu:
 
+PENDING
+
 ### Information menu: 
 
 Displays information about the elements drawn in the canvas. The options in this menu are:
 
-* **DCEL info: **points, edges and faces identifiers. PRE: Delaunay triangulation.
+* **DCEL info:** points, edges and faces identifiers. PRE: Delaunay triangulation.
 * **DCEL info:** points, edges and faces identifiers. PRE: Voronoi diagram.
 
 ### Clear menu: 
