@@ -29,8 +29,6 @@ To download it execute the command included below:
 
 Once executed this command you will find a `Delaunay` folder in the directory where you have downloaded the source code. 
 
-### **Compilation**
-
 Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. The software or tools required is listed below:
 
 * git
@@ -46,6 +44,8 @@ sudo apt-get install git g++ freeglut3-dev
 ```
 
 This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the [list of distributions](#Available-distributions) listed above).
+
+### **Compilation**
 
 To compile the application, move to the `Delaunay` folder and just type `make` in that directory and the compilation process will start. 
 
