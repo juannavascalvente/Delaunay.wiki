@@ -22,3 +22,39 @@ The "_Data set_" menu contains also other menu entries, that are described as fo
 * Read Voronoi:
 * Read Gabriel:
 
+As explained above, the list of options that a menu will display depends on the options selected before. All menu options are described below, indicating what data they depend on:
+
+Triangulation menu:
+* Star triangulation: It builds a star triangulation (INCLUDE LINK). PRE: set of points.
+* Delaunay triangulation: It builds the Delaunay triangulation using the incremental algorithm (INCLUDE LINK). PRE: set of points
+
+Figures menu:
+
+* Convex hull: draws the set of points and its convex hull. PRE: triangulation computed.
+* Circumcentres: draws the triangles circumcentres.  PRE: triangulation computed.
+* Edges circles: for each edge it draws a circle whose centre is the edge middel point. PRE: triangulation computed.
+* Voronoi: draws the Voronoi diagram. PRE: Delaunay computed.
+* Closest to a given: locates the closest point of the set to an input point. PRE: Delaunay computed.
+* Two closest points: locates the two closest points of the set. PRE: Delaunay computed.
+* Locate face:
+* Triangulation path: draws the line between two input points and highlights the faces of the Delaunay triangulation visited by the line. PRE: Delaunay triangulation.
+* Filter edges: filter the edges whose length is lower than a given threshold. PRE: triangulation computed.
+* Gabriel: draws the Gabriel graph of the set of points. PRE: Voronoi diagram-
+* Voronoi path: draws the line between two input points and highlights the faces of the Voronoi diagram visited by the line. PRE: Voronoi diagram.
+
+Export menu:
+
+Information menu: 
+
+Displays information about the elements drawn in the canvas. The options in this menu are:
+
+* DCEL info: points, edges and faces identifiers. PRE: Delaunay triangulation.
+* DCEL info: points, edges and faces identifiers. PRE: Voronoi diagram.
+
+Clear menu: 
+
+Clears all data from screen and resets the status (there is not set of points).
+
+Zoom menu: 
+
+Not implemented yet. It zooms the square selected with the mouse.
