@@ -1,5 +1,3 @@
-# User Manual
-
 This section describes the basic configuration parameters that the user needs to know to be able to executed the application and modify the parameters to customize the application.
 
 The application executes in three different modes:
