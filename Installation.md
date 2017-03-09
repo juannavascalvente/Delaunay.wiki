@@ -28,6 +28,8 @@ Before compile the software it could be necessary to install some dependencies, 
 
 APT_GET_INSTALL
 
+This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the list of distributions listed above).
+
 To compile the application just type `make` in that directory and the compilation process will start. 
 
 Once compiled, you will find a Delaunay executable in your folder. To check the compilation has been successfully please type the command `./Delaunay` and an usage message will be printed.
