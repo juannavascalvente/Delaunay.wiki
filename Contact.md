@@ -1,4 +1,4 @@
-Mail address
+**Mail address**
 
 If you find any bug or you have any doubt or suggestion about the software please feel free to contact me at delaunayusers@gmail.com. 
 
