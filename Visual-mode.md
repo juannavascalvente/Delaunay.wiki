@@ -10,7 +10,7 @@ The initial menu displays the following menu entries:
 
 * **Data set**: generates the data reading from files or generating the data.
 * **Read parameters**: reads the parameters of the configuration file. If the user modifies any parameter of the configuration file it is necessary to click this option to update the application values.
-*** Quit**: exits the application.
+* ** Quit**: exits the application.
 
 The Data set menu contains also other menu entries, that are described as follows:
 
