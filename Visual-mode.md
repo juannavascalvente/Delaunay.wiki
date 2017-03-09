@@ -48,8 +48,8 @@ PENDING
 
 Displays information about the elements drawn in the canvas. The options in this menu are:
 
-* **DCEL info:** points, edges and faces identifiers. PRE: Delaunay triangulation.
-* **DCEL info:** points, edges and faces identifiers. PRE: Voronoi diagram.
+* **DCEL info:** points, edges and faces identifiers of a triangulation. PRE: Delaunay triangulation.
+* **Voronoi info:** points, edges and faces identifiers the Voronoi diagram. PRE: Voronoi diagram.
 
 ### Clear menu: 
 
