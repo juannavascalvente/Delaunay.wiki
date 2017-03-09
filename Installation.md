@@ -22,7 +22,7 @@ GIT COMMAND
 
 ### **Compilation**
 
-Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. 
+Once downloaded, you will find a `Delaunay` folder in the directory where you have downloaded the source code. 
 
 Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. To be able to compile the application just install the following software:
 
