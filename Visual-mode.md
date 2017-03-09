@@ -1,0 +1,3 @@
+Visual execution mode
+
+This section describes the visual mode of the application. In this mode the user can visualize the figures as they are built during the execution. Some of the parameters of the application can be controlled using the input configuration file (if you find useful to add new parameters please visit the [contact me](https://github.com/juannavascalvente/Delaunay/wiki/Contact) section to send us an email)
