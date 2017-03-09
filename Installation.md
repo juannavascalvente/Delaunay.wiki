@@ -32,6 +32,7 @@ Once executed this command you will find a `Delaunay` folder in the directory wh
 Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. To be able to compile the application just install the following software:
 
 `sudo apt-get update`
+
 `sudo apt-get install build-essential`
 `sudo apt-get install freeglut3-dev`
 
