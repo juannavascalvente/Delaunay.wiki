@@ -22,7 +22,7 @@ XXXXXXX
 
 ### **Compilation**
 
-Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. To compile the application just type make in that directory and the compilation process will start. 
+Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. To compile the application just type `make` in that directory and the compilation process will start. 
 
 Once compiled, you will find a Delaunay executable in your folder. To check the compilation has been successfully please type this command:
 
