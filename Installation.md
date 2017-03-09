@@ -23,7 +23,7 @@ sudo apt-get update
 sudo apt-get install git
 ```
 
-To download it execute the steps included below (install git if not present in your system):
+To download it execute the command included below:
 
 `git clone https://github.com/juannavascalvente/Delaunay.git`
 
