@@ -20,6 +20,7 @@ First it is necessary to download the source code to any folder in your computer
 
 ----
 sudo apt-get update
+
 cd scipion 
 ----
 
