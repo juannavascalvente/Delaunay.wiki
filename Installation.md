@@ -18,9 +18,10 @@ As soon as it is tested in any other platform it will be included in the list in
 
 First it is necessary to download the source code to any folder in your computer. First create a folder where you want to download the source code and move to that folder. It is necessary to have git installed on your computer. If don't, just type the following commands:
 
-`sudo apt-get update`
-
-`sudo apt-get install git`
+``
+sudo apt-get update
+sudo apt-get install git
+``
 
 To download it execute the steps included below (install git if not present in your system):
 
