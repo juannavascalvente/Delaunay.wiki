@@ -12,7 +12,7 @@ The initial menu displays the following menu entries:
 * **Read parameters**: reads the parameters of the configuration file. If the user modifies any parameter of the configuration file it is necessary to click this option to update the application values.
 * **Quit**: exits the application.
 
-The Data set menu contains also other menu entries, that are described as follows:
+The "_Data set_" menu contains also other menu entries, that are described as follows:
 
 * **Generate randomly**: generates a set of points distributed randomly in the canvas.
 * **Generate clusters**: generates the set of points grouped in clusters.
