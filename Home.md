@@ -23,4 +23,6 @@ If you want to contribute to the development of this application please feel fre
 
 **Implementation details**
 
-This section describes the most important implementation details of the software. It includes the description of the algorithms used to build the triangulation and any other diagram, including some performance and statistics obtained from the execution of the application
+This [section](https://github.com/juannavascalvente/Delaunay/wiki/Implementation-details) describes the most important implementation details of the software. It includes the description of the algorithms used to build the triangulation and any other diagram, including some performance and statistics obtained from the execution of the application.
+
+The algorithms are introduced and then some low level implementation details are given. In some cases diagrams are presented to help understanding the algorithm, and some other cases a pseudo-code has been included.
