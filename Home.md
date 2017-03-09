@@ -13,7 +13,7 @@ to reproduce those diagrams so the user can load it later on or use it in other 
 This section describes the platforms that has been tested to execute the application and the steps
 that must be taken to be able to compile and execute the application.
 
-* User Manual
+* [User manual](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual)
 
 This section includes the user manual that describes how to execute the application modify parameters to customize the execution and describe other executions mode (testing, obtain statiscics, etc)
 
