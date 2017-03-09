@@ -6,9 +6,9 @@ The application has been developed in C++ and using Ubuntu as the development ta
 
 The core of the source code application does not have any dependency on any library, but the visual execution uses openGL as the graphic engine. Also it uses openMP to improve the performance of the application, so it is required to have it installed (main c++ compilers include it) to fully exploit the performance of the application.
 
-### **Available architectures**
+### **Available distributions**
 
-The list of architectures and OS that has been tested are:
+The list of distributions where the software has been already tested are:
 
 * Ubuntu 16.04
 
@@ -28,7 +28,7 @@ Before compile the software it could be necessary to install some dependencies, 
 
 APT_GET_INSTALL
 
-This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the list of distributions listed above).
+This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the [list of distributions](#Available-distributions) listed above).
 
 To compile the application just type `make` in that directory and the compilation process will start. 
 
