@@ -1,5 +1,3 @@
-# Software installation
-
 ## **Software description**
 
 The application has been developed in C++ and using Ubuntu as the development target machine. The code has been implemented trying to avoid any dependency on the OS, but currently it has been only executed in such platform. 
