@@ -1,0 +1,26 @@
+The Delaunay software is an application that builds triangulations using a set of points as input. The main 
+triangulation build in this application is the Delaunay triangulation, that is a triangulation that minimizes the
+angles of the triangles of the triangulation.
+
+This application allows you to visualize the triangulations and using this triangulation as the basis it can
+build and visualize other diagrams, such Voronoi or Gabriel graph. Also it allows to export the data that allows
+to reproduce those diagrams so the user can load it later on or use it in other applications.
+
+Getting started
+
+Installation
+
+This section describes the platforms that has been tested to execute the application and the steps
+that must be taken to be able to compile and execute the application.
+
+User Manual
+
+This section includes the user manual that describes how to execute the application modify parameters to customize the execution and describe other executions mode (testing, obtain statiscics, etc)
+
+How to contribute
+
+If you want to contribute to the development of this application please feel free to contact me and make any suggestions or notify any problem found when executing the application.
+
+Implementation details
+
+This section describes the most important implementation details of the software. It includes the description of the algorithms used to build the triangulation and any other diagram, including some performance and statistics obtained from the execution of the application
