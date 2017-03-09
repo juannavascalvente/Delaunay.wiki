@@ -1,6 +1,6 @@
 # Software installation
 
-**Software description**
+## **Software description**
 
 The application has been developed in C++ and using Ubuntu as the development target machine. The code has been implemented trying to avoid any dependency on the OS, but currently it has been only executed in such platform. 
 
@@ -19,6 +19,8 @@ As soon as it is tested in any other platform it will be included in the list in
 First it is necessary to download the source code to any folder in your computer. To download it execute the steps included below:
 
 XXXXXXX
+
+**### Compilation**
 
 Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. To compile the application just type make in that directory and the compilation process will start. 
 
