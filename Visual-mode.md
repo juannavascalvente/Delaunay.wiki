@@ -14,9 +14,9 @@ The initial menu displays the following menu entries:
 
 The Data set menu contains also other menu entries, that are described as follows:
 
-* Generate randomly: generates a set of points distributed randomly in the canvas.
-* Generate clusters: generates the set of points grouped in clusters.
-* Read points from flat file: read points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
+* **Generate randomly**: generates a set of points distributed randomly in the canvas.
+* **Generate clusters**: generates the set of points grouped in clusters.
+* **Read points from flat file**: read points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
 * Read points from DCEL file:
 * Read DCEL:
 * Read Voronoi:
