@@ -19,7 +19,7 @@ This section includes the user manual that describes how to execute the applicat
 
 **How to contribute**
 
-If you want to contribute to the development of this application please feel free to contact me and make any suggestions or notify any problem found when executing the application.
+If you want to contribute to the development of this application please feel free to [contact me](https://github.com/juannavascalvente/Delaunay/wiki/Contact) and make any suggestions or notify any problem found when executing the application.
 
 **Implementation details**
 
