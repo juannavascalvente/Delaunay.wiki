@@ -20,7 +20,7 @@ First it is necessary to download the source code to any folder in your computer
 
 ```
 sudo apt-get update
-sudo apt-get install git
+sudo apt-get install git 
 ```
 
 To download it execute the command included below:
@@ -42,7 +42,7 @@ To install all required dependencies just executed the following commands (git w
 ```
 sudo apt-get update
 sudo apt-get install build-essential
-sudo apt-get install freeglut3-dev
+sudo apt-get install git g++ freeglut3-dev
 ```
 
 This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the [list of distributions](#Available-distributions) listed above).
