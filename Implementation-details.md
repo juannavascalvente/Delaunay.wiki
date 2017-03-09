@@ -1,3 +1,3 @@
 # Implementation details
 
-![](/home/juan.navas/Dropbox/profesional/Under-Construction)
+![](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Under-Construction.jpg)
