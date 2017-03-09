@@ -16,16 +16,20 @@ As soon as it is tested in any other platform it will be included in the list in
 
 ### **Installation**
 
-First it is necessary to download the source code to any folder in your computer. To download it execute the steps included below:
+First it is necessary to download the source code to any folder in your computer. First create a folder where you want to download the source code and move to that folder. To download it execute the steps included below:
 
-XXXXXXX
+GIT COMMAND
 
 ### **Compilation**
 
-Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. To compile the application just type `make` in that directory and the compilation process will start. 
+Once downloaded, you will find a XXXX folder in the directory where you have downloaded the source code. 
 
-Once compiled, you will find a Delaunay executable in your folder. To check the compilation has been successfully please type this command:
+Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. To be able to compile the application just install the following software:
 
-./Delaunay
+APT_GET_INSTALL
+
+To compile the application just type `make` in that directory and the compilation process will start. 
+
+Once compiled, you will find a Delaunay executable in your folder. To check the compilation has been successfully please type the command `./Delaunay` and an usage message will be printed.
 
 The installation process has finished at this point. Please, read the user documentation before use the software to fully understand how to use the application. There is a full documentation section that includes an [user manual](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual).
