@@ -6,7 +6,7 @@ The application has been developed in C++ and using Ubuntu as the development ta
 
 The core of the source code application does not have any dependency on any library, but the visual execution uses openGL as the graphic engine. Also it uses openMP to improve the performance of the application, so it is required to have it installed (main c++ compilers include it) to fully exploit the performance of the application.
 
-### ### **Available architectures**
+### **Available architectures**
 
 The list of architectures and OS that has been tested are:
 
