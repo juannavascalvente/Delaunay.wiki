@@ -1,5 +1,3 @@
-## Visual execution mode
-
 This section describes the visual mode of the application. In this mode the user can visualize the figures as they are built during the execution. Some of the parameters of the application can be controlled using the input configuration file (if you find useful to add new parameters please visit the [contact me](https://github.com/juannavascalvente/Delaunay/wiki/Contact) section to send us an email).
 
 The visual mode can be executed just typing the command `./Delaunay -visual configFile`. This will open the canvas where the data is displayed and the user can start to use the application. A default configuration file is created in the root folder of the project when downloading the source code (named `config.txt`). There is [configuration file template](https://github.com/juannavascalvente/Delaunay/wiki/Configuration-file-template) where all attributes are described.
