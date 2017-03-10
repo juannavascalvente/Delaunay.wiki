@@ -1,4 +1,4 @@
-The DCEL stands for Doubly-connected edge list. It is a very efficient data structure that allows to store the surface division of a plane into triangles. This data is composed of vertex, edges and faces. This data structure is very efficient as it allows to access data in almost constant time and allows to build figures such triangulations very efficiently.
+The DCEL stands for Doubly-connected edge list. It is a very efficient data structure that allows to store the surface division of a plane into figures (triangles in case of triangulations). This data structure is very efficient as it allows to access data in almost constant time and allows to build figures such triangulations very efficiently.
 
 The DCEL data stores information about all the points, edges and faces of the triangulation in vectors so the access to any of them is almost constant. Once recovered the data (a point, edge or face) some operations that could take a lot of time can be accessed also in almost constant time. i.e. neighbors points of a given point can be obtained by just checking the edges departing from that point.
 
@@ -15,3 +15,4 @@ For every edge, the DCEL stores information about neighbors edges (previous, nex
 
 An example of a DCEL is displayed below:
  
+Yoy can find more information about DCEL data structure and its usages in [wikipedia](https://en.wikipedia.org/wiki/Doubly_connected_edge_list).
