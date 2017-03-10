@@ -1,8 +1,10 @@
-This section describes the visual mode of the application. In this mode the user can visualize the figures as they are built during the execution. Some of the parameters of the application can be controlled using the input configuration file (if you find useful to add new parameters please visit the [contact me](https://github.com/juannavascalvente/Delaunay/wiki/Contact) section to send us an email).
+This section describes the visual mode of the application. In the visual mode the user can visualize the figures as they are built during the execution. 
 
-The visual mode can be executed just typing the command `./Delaunay -visual configFile`. This will open the canvas where the data is displayed and the user can start to use the application. A default configuration file is created in the root folder of the project when downloading the source code (named `config.txt`). There is [configuration file template](https://github.com/juannavascalvente/Delaunay/wiki/Configuration-file-template) where all attributes are described.
+The parameters of the application can be set up using the input configuration file (if you find useful to add new parameters please visit the [contact me](https://github.com/juannavascalvente/Delaunay/wiki/Contact) section to send us an email). The configuration file can be modified on-the-fly, that is, the user can modify the parameters and reread the file using a menu option and the values are loaded.
 
-Once executed, the canvas is displayed and bu clicking the right button of the mouse a set of menus are displayed where the user can select different options. Depending on the data generated during the execution, some menu entries will be displayed or not, i.e. if there is no triangulation, the Voronoi entry will not be displayed.
+The visual mode can be executed just typing the command `./Delaunay -visual configFile`. There is an optional parameter that, if set, prints the log messages in the screen. This is useful when debugging the application. All the log information is always written to a log file, `logFile.txt` in the root folder, that can be analyzed of there is any problem during the execution. Anyway, any major error (i.e. try to open a non existing file) will be printed to the standard output. A default configuration file is created in the root folder of the project when downloading the source code (named `config.txt`). There is [configuration file template](https://github.com/juannavascalvente/Delaunay/wiki/Configuration-file-template) where all attributes are described.
+
+Once executed, the canvas is displayed and by clicking the right button of the mouse a set of menus are displayed where the user can select different options. Depending on the data currently generated some menu entries will be displayed or not, i.e. if there is no triangulation, the Voronoi entry will not be displayed.
 
 The initial menu displays the following menu entries:
 
@@ -14,17 +16,18 @@ The initial menu displays the following menu entries:
 
 * **Generate randomly**: generates a set of points distributed randomly in the canvas.
 * **Generate clusters**: generates the set of points grouped in clusters.
-* **Read points from flat file**: read points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
-* Read points from DCEL file:PENDING
-* Read DCEL:PENDING
-* Read Voronoi:PENDING
-* Read Gabriel:PENDING
+* **Read points from flat file**: reads points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
+* **Read points from DCEL file**: reads points (only points) from a DCEL data file. The DCEL format is one of the basis of the performance of this application and it is described in the [DCEL format section](https://github.com/juannavascalvente/Delaunay/wiki/DCEL-format-description)).
+* **Read DCEL**: reads the whole DCEL data from a file.
+* **Read DCEL Delaunay**: reads the whole DCEL data from a file and also the graph required to build the Delaunay incremental algorithm (see Deluany incremental algorithm[Delaunay incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm) for further details).
+* **Read Voronoi**: PENDING
+* **Read Gabriel**:PENDING
 
 As explained above, the list of options that a menu will display depends on the options selected before. All menu options are described below, indicating what data they depend on:
 
 ### Triangulation menu:
-* **Star triangulation**: It builds a star triangulation (INCLUDE LINK). PRE: set of points.
-* **Delaunay triangulation:** It builds the Delaunay triangulation using the incremental algorithm (INCLUDE LINK). PRE: set of points
+* **Star triangulation**: It builds a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). PRE: set of points.
+* **Delaunay triangulation:** It builds the Delaunay triangulation using the [incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm). PRE: set of points
 
 ### Figures menu:
 
@@ -42,7 +45,8 @@ As explained above, the list of options that a menu will display depends on the 
 
 ### Export menu:
 
-PENDING
+* **Write flat file**: writes the set of points to a flat file.
+* **Write DCEL file**: write the data to a DCEL file.
 
 ### Information menu: 
 
