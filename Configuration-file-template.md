@@ -16,7 +16,7 @@ This section lists all the configuration parameters including their meaning, def
 | CLOSEST_POINT | String | (X,Y) | X | Point whose closest point must be located |
 | N_ANCHORS | Integer | 0..MAX INT | X | Path and file name that contains flat set of points |
 | MIN_LENGTH_EDGE | Integer | 0..MAX INT | X | Number of anchors |
-| ZOOM | String | (X1,Y1,X2,Y2) | NOT IMPLEMENTED | NOT IMPLEMENTED |
+| ZOOM | N/A | N/A | N/A | N/A |
 | CLUSTER_SET | String | N/A | N/A | Number of cluster and radius |
 
 Some of the parameters are described in detail as the description included above must be detailed: number of anchors and cluster set.
