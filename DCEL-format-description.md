@@ -11,7 +11,7 @@ The key of this format is the information stored in the edges. The image depicte
 
 ![](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/dcel.png)
 
-For every edge, the DCEL stgores the p
+For every edge, the DCEL stores information about neighbors edges (previous, next and twin) and this allows to recover information about neighbors faces and points. This information is very useful when building some figures (i.e. Voronoi diagram) and the almost constant access time to these data is the key of this data structure. The way this information is used to build most of the figures is described in the [implementation details section](https://github.com/juannavascalvente/Delaunay/wiki/Implementation-details).
 
 An example of a DCEL is displayed below:
  
