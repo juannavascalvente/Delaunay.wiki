@@ -17,7 +17,7 @@ This section lists all the configuration parameters including their meaning, def
 | N_ANCHORS | Integer | 0..MAX INT | X | Path and file name that contains flat set of points |
 | MIN_LENGTH_EDGE | Integer | 0..MAX INT | X | Number of anchors |
 | ZOOM | N/A | N/A | N/A | N/A |
-| CLUSTER_SET | (Int,Int) | (*) | N/A | Number of cluster and radius |
+| CLUSTER_SET | (Int,Int) | (1) | N/A | Number of cluster and radius |
 
 Some of the parameters are described in detail as the description included above must be detailed: `N_ANCHORS` and `CLUSTER_SET`.
 
@@ -25,4 +25,5 @@ Some of the parameters are described in detail as the description included above
 
 `CLUSTER_SET` determines the number of set to be created and the radius of the clusters. When generating cluster set of points, the number of points specified in `N_POINTS` is distributed equally among the number of clusters and every point in each cluster will no be further than radius from the cluster center. 
 
-(*)The range of valid values of this parameter depends on `N_POINTS` because the number of clusters cannot be higher than the number of points. If `N_POINTS` is not a multiple of the number of clusters then last clusters contain 1 element less than the others.
+(1)
+The range of valid values of this parameter depends on `N_POINTS` because the number of clusters cannot be higher than the number of points. If `N_POINTS` is not a multiple of the number of clusters then last clusters contain 1 element less than the others.
