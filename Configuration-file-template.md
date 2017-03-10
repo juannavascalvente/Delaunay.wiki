@@ -19,7 +19,7 @@ This section lists all the configuration parameters including their meaning, def
 | ZOOM | N/A | N/A | N/A | N/A |
 | CLUSTER_SET | String | N/A | N/A | Number of cluster and radius |
 
-Some of the parameters are described in detail as the description included above must be detailed: number of anchors and cluster set.
+Some of the parameters are described in detail as the description included above must be detailed: `N_ANCHORS` and `CLUSTER_SET`.
 
 `N_ANCHORS` determines the number of initial points used to locate the closes point to a given point when it is determined using a normal triangulation (not Delaunay). The anchors are selected randomly from the set of points and the closest to the given point is used as initial point to located the closest.
 
