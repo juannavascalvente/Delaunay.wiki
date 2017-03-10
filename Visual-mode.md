@@ -19,7 +19,7 @@ The initial menu displays the following menu entries:
 * **Read points from flat file**: reads points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
 * **Read points from DCEL file**: reads points (only points) from a DCEL data file. The DCEL format is one of the basis of the performance of this application and it is described in the [DCEL format section](https://github.com/juannavascalvente/Delaunay/wiki/DCEL-format-description)).
 * **Read DCEL**: reads the whole DCEL data from a file.
-* **Read DCEL Delaunay**: reads the whole DCEL data from a file and also the graph required to build the Delaunay incremental algorithm (see Deluany incremental algorithm[Delaunay incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm) for further details).
+* **Read DCEL Delaunay**: reads the whole DCEL data from a file and also the graph required to build the Delaunay incremental algorithm (see Deluany incremental algorithm [Delaunay incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm) for further details).
 * **Read Voronoi**: PENDING
 * **Read Gabriel**:PENDING
 
