@@ -21,6 +21,6 @@ This section lists all the configuration parameters including their meaning, def
 
 Some of the parameters are described in detail as the description included above must be detailed: number of anchors and cluster set.
 
-The number of anchors determines the number of initial points used to locate the closes point to a given point when it is determined using a normal triangulation (not Delaunay). The anchors are selected randomly from the set of points and the closest to the given point is used as initial point to located the closest.
+`N_ANCHORS` determines the number of initial points used to locate the closes point to a given point when it is determined using a normal triangulation (not Delaunay). The anchors are selected randomly from the set of points and the closest to the given point is used as initial point to located the closest.
 
-Cluster set determines the number of set to be created and the radius of the clusters. When generating cluster set of points, the number of points specified in `N_POINTS` is distributed equally among the number of clusters and every point in each cluster will no be further than radius from the cluster center.
+`CLUSTER_SET` determines the number of set to be created and the radius of the clusters. When generating cluster set of points, the number of points specified in `N_POINTS` is distributed equally among the number of clusters and every point in each cluster will no be further than radius from the cluster center.
