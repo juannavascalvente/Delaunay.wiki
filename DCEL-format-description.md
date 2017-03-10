@@ -9,6 +9,8 @@ The information stored for every element of the DCEL is described below:
 
 The key of this format is the information stored in the edges. The image depicted below illustrates the information:
 
+![](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/dcel.png)
+
 For every edge, the DCEL stgores the p
 
 An example of a DCEL is displayed below:
