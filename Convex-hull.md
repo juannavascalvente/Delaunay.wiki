@@ -1,5 +1,7 @@
 The convex hull of a set of points is a figure that encloses all other points of the set inside it. This idea is  illustrated in the figure included below:
 
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
 More information about the convex hull can be found in [wikipedia](https://en.wikipedia.org/wiki/Convex_hull).
 
 Implementation details
