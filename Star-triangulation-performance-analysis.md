@@ -28,7 +28,7 @@ V = V<sub>B</sub> + V<sub>I</sub>
 
 where `V<sub>B</sub>` is the number of vertices in convex hull and `V<sub>I</sub>` the number of internal vertices, and also given:
 
-`E = E<sub>B</sub> + E<sub>I</sub>`
+E = E<sub>B</sub> + E<sub>I</sub>
 
 where `E<sub>B</sub>` is the number of external edges and `E<sub>I</sub>` the number of external, then it can be shown the following formulas:
 
