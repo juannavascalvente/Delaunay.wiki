@@ -24,7 +24,7 @@ _Face memory_ = edge Id = 4 B<br>
 
 There is a formula that defines the maximum number of triangles and edges required to build a triangulation, and this value depends on the number of points in the convex hull of the set. Given:
 
-`V = V<sub>B</sub> + V<sub>I</sub>`
+V = V<sup>B</sup> + V<sub>I</sub>
 
 where `V<sub>B</sub>` is the number of vertices in convex hull and `V<sub>I</sub>` the number of internal vertices, and also given:
 
