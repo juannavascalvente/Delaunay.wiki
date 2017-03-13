@@ -4,7 +4,7 @@ The figure included below illustrates those situations.
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-The key operation to build this triangulation is to find out if a point lies inside the circumcircle formed by the three points. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
+The key operation to build this triangulation is to find out if a point lies inside the circumcircle formed by the three vertex of the triangle. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
 | A<sub>x</sub>      A<sub>y</sub>      (A<sub>x</sub><sup>2</sup> + A<sub>y</sub><sup>2</sup>)      1 | <br />
 | B<sub>x</sub>      B<sub>y</sub>      (B<sub>x</sub><sup>2</sup> + B<sub>y</sub><sup>2</sup>)      1 | <br />
