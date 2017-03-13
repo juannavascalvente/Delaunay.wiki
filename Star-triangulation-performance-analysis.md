@@ -10,9 +10,9 @@ The execution time of this algorithm has been measured for different set of poin
 
 In terms of memory usage, this algorithm requires to create L points, M edges and N faces. As we are storing this data in a DCEL, we have to compute the memory using this formula, and assuming we use a double for every coordinate (8 Bytes) and an integer for identifiers (4 Bytes):
 
-Point memory = X-coordinate + Y-coordinate + edge Id = 30 B <br>
-Edge memory = origin Id + twin edge id + previous edge id + next edge id + face id = 20 B <br>
-Face memory = edge Id = 4 B<br>
+_Point memory_ = X-coordinate + Y-coordinate + edge Id = 30 B <br>
+_Edge memory_ = origin Id + twin edge id + previous edge id + next edge id + face id = 20 B <br>
+_Face memory_ = edge Id = 4 B<br>
 
 There is a formula that defines the maximum number of triangles and edges required to build a triangulation, and this value depends on the number of points in the set. This formula is:
 
