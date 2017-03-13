@@ -1,4 +1,4 @@
-A Delaunay triangulation is a special subdivision of the plane into triangles that fulfill the condition that for every triangle, the circle formed by its three vertex does not encloses any other points of the set. This feature minimizes the angle of the triangles of the triangulation. 
+A Delaunay triangulation is a special subdivision of the plane into triangles that fulfill the condition that for every triangle, the circle formed by its three vertex does not encloses any other point of the set. This feature minimizes the angle of the triangles of the triangulation. 
 
 The figure included below illustrates those situations.
 
