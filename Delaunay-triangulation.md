@@ -1,0 +1,1 @@
+A Delaunay triangulation is a special subdivision of the plane into triangles.
