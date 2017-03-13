@@ -22,13 +22,27 @@ _Point memory_ = X-coordinate + Y-coordinate + edge Id = 30 B <br>
 _Edge memory_ = origin Id + twin edge id + previous edge id + next edge id + face id = 20 B <br>
 _Face memory_ = edge Id = 4 B<br>
 
-There is a formula that defines the maximum number of triangles and edges required to build a triangulation, and this value depends on the number of points in the set. This formula is:
+There is a formula that defines the maximum number of triangles and edges required to build a triangulation, and this value depends on the number of points in the convex hull of the set. Given:
+
+`V = V<sub>B</sub> + V<sub>I</sub>`
+
+where `V<sub>B</sub>` is the number of vertices in convex hull and `V<sub>I</sub>` the number of internal vertices, and also given:
+
+`E = E<sub>B</sub> + E<sub>I</sub>`
+
+where `E<sub>B</sub>` is the number of external edges and `E<sub>I</sub>` the number of external, then it can be shown the following formulas:
+
+`V<sub>B</sub> = E<sub>B</sub>`
+
+`E = 2V<sub>B</sub> + 3V<sub>I</sub> - 3`
+
+`N = V<sub>B</sub> + 2V<sub>I</sub> - 2`
 
 If this values are multiplied by the amount of memory per point, edge and face, the amount of memory required can be computed. The graphic included below describes the theoretical amount of memory required depending on the number of samples:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-As there are some extra data structures required we have used [valgrind](http://valgrind.org/) to measure the amount of memory used to compute the star triangulation, and the results have been included in the graphic included below:
+As there are some extra data structures required in the software we have used [valgrind](http://valgrind.org/) to measure the amount of memory used to compute the star triangulation, and the results have been included in the graphic included below:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
