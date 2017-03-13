@@ -2,6 +2,8 @@ The convex hull of a given set of points is the convex polygon that surrounds al
 
 The convex hull of a given set of points can be computed very efficiently once the triangulation has been computed. In the application there are two type of triangulations and so there are two methods to compute it: using the triangulation computed from star triangulation and using the triangulation obtained from the incremental algorithm. Each method is described below.
 
+More information about the convex hull can be found in [wikipedia](https://en.wikipedia.org/wiki/Convex_hull).
+
 **From star triangulation**
 
 The convex hull of the star triangulation is computed at the same time the triangulation is computed. As described in the algorithm details section, the convex hull is required at any time a new point is added: once added the point it is necessary to check if the convex hull must be computed again and so it is necessary to keep the convex hull stored in a data structure. 
