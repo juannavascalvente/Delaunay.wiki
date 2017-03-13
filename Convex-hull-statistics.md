@@ -1,0 +1,3 @@
+As described in the convex hull implementation details, the computation of the convex hull using any of the two triangulations is almost executed in constant time. The only statistics that can be obtained is the average number of points in the convex hull of a triangulation. To characterize this analysis we have used two set of points distribution: random set of points and random clusters.
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXx
