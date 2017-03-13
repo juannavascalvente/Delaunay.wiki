@@ -1,6 +1,6 @@
 ## **Software description**
 
-The application has been developed in C++ and using Ubuntu as the development target machine. The code has been implemented trying to avoid any dependency on the OS, but currently it has been only executed in such platform. 
+The application has been developed in C++ and using Ubuntu as the development target machine. The code has been implemented trying to avoid any dependency on the OS, avoiding also any call to specific commercial library implementations (i.e. Windows threads).
 
 The core of the source code application does not have any dependency on any library, but the visual execution uses openGL as the graphic engine. Also it uses openMP to improve the performance of the application, so it is required to have it installed (most c++ compilers include it) to fully exploit the performance of the application.
 
@@ -8,6 +8,7 @@ The core of the source code application does not have any dependency on any libr
 
 The list of distributions where the software has been already tested are:
 
+* Ubuntu 14.04.05
 * Ubuntu 16.04
 
 As soon as it is tested in any other platform it will be included in the list included above.
