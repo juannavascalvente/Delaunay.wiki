@@ -1,1 +1,26 @@
-XXXX
+This algorithm is executed in different steps, as detailed in the algorithm flow chart. This section analyzes each step taking into account the amount of operations to execute and providing an analysis of the resources required to execute it: execution time and memory usage.
+
+The first step finds in the set of points the point whose y coordinate is the lowest of the set. This requires to look through the set of points, that is, it requires O(n).
+
+Second step is to order the array in ascending angular order. The optimal algorithm to order an array spends O(nlogn). In this analysis we assume the cost of computing the angle as constant.
+
+Third step adds a new point and creates a new triangle. If the convex hull must not be updated then we have finished the process; if not, it is necessary to create N new triangles. The number of new triangles to be created has been measured and it is necessary to create.XXXXXXXXXXXXXXXXXXXX. This process must be executed for all points in the set and so it is necessary to executed O(n) insertions.
+
+The execution time of this algorithm has been measured for different set of points. The execution time of this algorithm is displayed below:
+
+In terms of memory usage, this algorithm requires to create L points, M edges and N faces. As we are storing this data in a DCEL, we have to compute the memory using this formula, and assuming we use a double for every coordinate (8 Bytes) and an integer for identifiers (4 Bytes):
+
+Point memory = X-coordinate + Y-coordinate + edge Id = 30 Bytes
+Edge memory = origin point Id + twin edge id + previous edge id + next edge id + face id = 20 Bytes
+Face memory = edge Id = 4 Bytes
+
+There is a formula that defines the maximum number of triangles and edges required to build a triangulation, and this value depends on the number of points in the set. This formula is:
+
+If this values are multiplied by the amount of memory per point, edge and face, the amount of memory required can be computed. The graphic included below describes the theoretical amount of memory required depending on the number of samples:
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+As there are some extra data structures required we have used [valgrind](http://valgrind.org/) to measure the amount of memory used to compute the star triangulation, and the results have been included in the graphic included below:
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
