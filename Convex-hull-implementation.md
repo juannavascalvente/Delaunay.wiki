@@ -18,4 +18,4 @@ So, using this algorithm the convex hull is already computed, so there are no ex
 
 **From incremental Delaunay algorithm**
 
-Some statistics about the convex hull computations can be found in the convex hull statistics section.
+Some statistics about the convex hull computations can be found in the [convex hull statistics](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-statistics).
