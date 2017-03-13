@@ -4,6 +4,11 @@ The figure included below illustrates those situations.
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
+The key operation to build this triangulation is to find out if a point lies inside the circumcircle formed by the three points. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
+
+Ax   Ay   Ax<sup>2</sup>) + Ay2
+
+
 There are several applications of the Delaunay triangulation in real world:
 
 * Terrain surface reconstruction.
@@ -20,6 +25,6 @@ There is an entry in the [wikipedia](https://en.wikipedia.org/wiki/Delaunay_tria
 
 There are several ways to compute the Delaunay triangulation of a set of points. The first approach would be to create any triangulation and start checking all edges of the triangulation and test if it is a valid Delaunay edge. An edge is a valid Delaunay edge if the two triangles that share the edge are valid Delaunay triangles. A triangle is a valid Delaunay triangle if the circle formed by its three vertex does not enclose any other point of the set. 
 
-In this software, the triangulation computed is a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm), that has been described in this section. Once computed it starts checking all the edges of the triangulation and _"flipping"_ edges when required. An edge is flipped when it is not a valid Delaunay edge.
+In this software, the initial triangulation computed is a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). Once computed it starts checking all the edges of the triangulation and _"flipping"_ edges when required. An edge is flipped when it is not a valid Delaunay edge. The performance and the amount of flipping operations required can be found in this [section](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-performance-analysis). More details about the implementation can be found in the Start triangulation section.
 
-A different algorithm to build the Delaunay triangulation would be to use the [incremental Delaunay](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-triangulation) triangulation, that is described in this section. This algorithm computes the triangulation from scratch and adds points to the triangulation and after any insertion it checks it is a Delaunay triangulation. If not then it fixes the edges that do not fulfills the condition. If it is a Delaunay triangulation it adds the next point.
+A different algorithm to build the Delaunay triangulation would be to use the [incremental Delaunay](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-triangulation) triangulation. This algorithm computes the triangulation from a initial triangle, inserts points to the triangulation and after any insertion it checks it is a Delaunay triangulation. If it is not a Delaunay triangulation then it fixes the edges that do not fulfills the condition. If it is a Delaunay triangulation it adds the next point. For further details about the implementation check its section.
