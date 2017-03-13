@@ -6,7 +6,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 The key operation to build this triangulation is to find out if a point lies inside the circumcircle formed by the three points. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
-Ax   Ay   Ax<sup>2</sup>) + Ay2
+A<sub>x</sub>   Ay   Ax<sup>2</sup> + Ay<sup>2</sup>
 
 
 There are several applications of the Delaunay triangulation in real world:
