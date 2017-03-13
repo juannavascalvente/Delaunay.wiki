@@ -23,7 +23,7 @@ The initial menu displays the following menu entries:
 * **Read Voronoi**: PENDING
 * **Read Gabriel**:PENDING
 
-As explained above, the list of options that a menu will display depends on the options selected before. All menu options are described below, indicating what data they depend on:
+As explained above, the list of options that a menu will display depends on the sequence of operations executed. All menu options are described below, indicating what data they depend on:
 
 ### Triangulation menu:
 * **Star triangulation**: It builds a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). PRE: set of points.
