@@ -1,10 +1,16 @@
 This algorithm is executed in different steps, as detailed in the algorithm flow chart. This section analyzes each step taking into account the amount of operations to execute and providing an analysis of the resources required to execute it: execution time and memory usage.
 
-The first step finds in the set of points the point whose y coordinate is the lowest of the set. This requires to look through the set of points, that is, it requires O(n).
+The first step finds in the set of points the point whose y coordinate is the lowest of the set. This requires to look through the set of points, that is, it requires `O(n)`.
 
-Second step is to order the array in ascending angular order. The optimal algorithm to order an array spends O(nlogn). In this analysis we assume the cost of computing the angle as constant.
+Second step is to order the array in ascending angular order. The optimal algorithm to order an array spends `O(nlogn)`. In this analysis we assume the cost of computing the angle as constant.
 
-Third step adds a new point and creates a new triangle. If the convex hull must not be updated then we have finished the process; if not, it is necessary to create N new triangles. The number of new triangles to be created has been measured and it is necessary to create.XXXXXXXXXXXXXXXXXXXX. This process must be executed for all points in the set and so it is necessary to executed O(n) insertions.
+Third step adds a new point and creates a new triangle. If the convex hull must not be updated then we have finished the process; if not, it is necessary to create N new triangles. The number of new triangles to be created has been measured and it is necessary to create.XXXXXXXXXXXXXXXXXXXX. This process must be executed for all points in the set and so it is necessary to executed `O(n)` insertions.
+
+So, resuming, the steps involved in this algorithm require:
+
+`O(n) + O(nlogn) + O(n) = O(nlogn)`
+
+where n is the number of points
 
 The execution time of this algorithm has been measured for different set of points. The execution time of this algorithm is displayed below:
 
