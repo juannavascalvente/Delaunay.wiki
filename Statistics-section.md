@@ -1,0 +1,1 @@
+This section provides analysis of the algorithms and data structures used in this software. This section is useful to compare algorithm and to highlight the bottlenecks.
