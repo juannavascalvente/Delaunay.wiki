@@ -2,7 +2,7 @@ This section lists all the configuration parameters including their meaning, def
 
 | Name | Type | Range | Default | Description |
 |------|------|-------|---------|-------------|
-| N_POINTS | Int | 0..MAX_INT | X | Number of points to generate |
+| N_POINTS | Int | 3..MAX_INT | X | Number of points to generate |
 | IN_FLAT_FILE | String | N/A | X | Input path and file set of points |
 | IN_DCEL_FILE | String | N/A | X | Input path and file DCEL data |
 | IN_GRAPH_FILE | String | N/A | X | Input path and file  Delaunay incremental algorithm  graph |
