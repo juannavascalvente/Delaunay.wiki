@@ -1,0 +1,1 @@
+The incremental Delaunay triangulation computes the triangulation starting with a initial triangle and adding a new point of the set to the triangulation. When adding a new point to the triangulation it checks if it is a Delaunay triangulation: if it is a Delaunay triangulation it adds the next point; if not, then it fixes the triangulation and continues with the next point. The 
