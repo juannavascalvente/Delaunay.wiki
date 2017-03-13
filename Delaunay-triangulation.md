@@ -16,7 +16,7 @@ Another important feature of a Delaunay triangulation is its relationship with t
 
 There is an entry in the [wikipedia](https://en.wikipedia.org/wiki/Delaunay_triangulation) where you can find more information about the Delaunay triangulation.
 
-Implementation details
+**Implementation details**
 
 There are several ways to compute the Delaunay triangulation of a set of points. The first approach would be to create any triangulation and start checking all edges of the triangulation and test if it is a valid Delaunay edge. An edge is a valid Delaunay edge if the two triangles that share the edge are valid Delaunay triangles. A triangle is a valid Delaunay triangle if the circle formed by its three vertex does not encloses any other point of the set. 
 
