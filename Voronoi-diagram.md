@@ -1,0 +1,10 @@
+The Voronoi diagram of a set of points is a special figure formed by a set of regions for every point of the set  and each point is known as the seed of its region. In this figure, each region determines the section of the plane where all points inside this area are closer to the region seed point that to any point of the set.
+
+This figure shows the Voronoi diagram of a set of points (right image has also its Delaunay triangulation):
+
+There are several applications of the Voronoi diagram in real world:
+
+* Computation of the closest point of a set of points to a given point.
+* Path (list of areas) between two points.
+
+More details about the Voronoi diagram can be found in this [link](https://en.wikipedia.org/wiki/Voronoi_diagram) in the wikipedia.
