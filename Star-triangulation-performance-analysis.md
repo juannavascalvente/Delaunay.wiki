@@ -14,6 +14,8 @@ where n is the number of points
 
 The execution time of this algorithm has been measured for different set of points. The execution time of this algorithm is displayed below:
 
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
 In terms of memory usage, this algorithm requires to create L points, M edges and N faces. As we are storing this data in a DCEL, we have to compute the memory using this formula, and assuming we use a double for every coordinate (8 Bytes) and an integer for identifiers (4 Bytes):
 
 _Point memory_ = X-coordinate + Y-coordinate + edge Id = 30 B <br>
