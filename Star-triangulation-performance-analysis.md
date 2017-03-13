@@ -10,7 +10,7 @@ The execution time of this algorithm has been measured for different set of poin
 
 In terms of memory usage, this algorithm requires to create L points, M edges and N faces. As we are storing this data in a DCEL, we have to compute the memory using this formula, and assuming we use a double for every coordinate (8 Bytes) and an integer for identifiers (4 Bytes):
 
-Point memory = X-coordinate + Y-coordinate + edge Id = 30 Bytes </br>
+Point memory = X-coordinate + Y-coordinate + edge Id = 30 Bytes <br>
 Edge memory = origin point Id + twin edge id + previous edge id + next edge id + face id = 20 Bytes</br>
 Face memory = edge Id = 4 Bytes</br>
 
