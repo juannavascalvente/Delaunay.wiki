@@ -2,7 +2,7 @@ This section lists and describes in detail some of the algorithms and data struc
 
 This list groups the most important figures that can be computed using this software. Each link describes the algorithm used in a separated web page:
 
-* [Star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-performance-analysis)
+* [Star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm)
 * [Delaunay triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-triangulation)
 * [Convex hull](https://github.com/juannavascalvente/Delaunay/wiki/_new)
 * [Voronoi diagram](https://github.com/juannavascalvente/Delaunay/wiki/Voronoi-diagram)
