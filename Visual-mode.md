@@ -19,7 +19,7 @@ The initial menu displays the following menu entries:
 * **Read points from flat file**: reads points from a flat file. The format of the input file is the number of points to read and then as many points as indicated in the first value of the file, where every point has a X and Y coordinate.
 * **Read points from DCEL file**: reads points (only points) from a DCEL data file. The DCEL format is one of the basis of the performance of this application and it is described in the [DCEL format section](https://github.com/juannavascalvente/Delaunay/wiki/DCEL-format-description)).
 * **Read DCEL**: reads the whole DCEL data from a file.
-* **Read DCEL Delaunay**: reads the whole DCEL data from a file and also the graph required to build the Delaunay incremental algorithm (see Deluany incremental algorithm [Delaunay incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm) for further details).
+* **Read DCEL Delaunay**: reads the whole DCEL data from a file and also the graph required to build the Delaunay incremental algorithm (see Deluany incremental algorithm [Delaunay incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-triangulation) for further details).
 * **Read Voronoi**: PENDING
 * **Read Gabriel**:PENDING
 
@@ -27,13 +27,13 @@ As explained above, the list of options that a menu will display depends on the 
 
 ### Triangulation menu:
 * **Star triangulation**: It builds a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). PRE: set of points.
-* **Delaunay triangulation:** It builds the Delaunay triangulation using the [incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-incremental-algorithm). PRE: set of points
+* **Delaunay triangulation:** It builds the Delaunay triangulation using the [incremental algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-triangulation). PRE: set of points
 
 ### Figures menu:
 
 * **Convex hull:** draws the set of points and its convex hull. PRE: triangulation computed.
 * **Circumcentres**: draws the triangles circumcentres.  PRE: triangulation computed.
-* **Edges circles**: for each edge it draws a circle whose centre is the edge middel point. PRE: triangulation computed.
+* **Edges circles**: for each edge it draws a circle whose centre is the edge middle point. PRE: triangulation computed.
 * **Voronoi**: draws the Voronoi diagram. PRE: Delaunay computed.
 * **Closest to a given:** locates the closest point of the set to an input point. PRE: Delaunay computed.
 * **Two closest points:** locates the two closest points of the set. PRE: Delaunay computed.
