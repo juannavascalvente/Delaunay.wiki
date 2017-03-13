@@ -27,7 +27,7 @@ To download the source code execute the command included below:
 
 Once executed this command you will find a `Delaunay` folder in the directory where you have downloaded the source code. 
 
-Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. The software or tools required is listed below:
+Before compile the software it could be necessary to install some dependencies, depending on the software already installed in your machine. The software or tools required are listed below:
 
 * git
 * g++
