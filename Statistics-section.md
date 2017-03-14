@@ -1,1 +1,5 @@
-This section provides analysis of the algorithms and data structures used in this software. This section is useful to compare algorithm and to highlight the bottlenecks.
+This section provides analysis of the algorithms and data structures used in this software. This section is useful as it provides information about the data structures, number of operations, memory usage and other features that must be taken into account to improve the performance of the algorithms.
+
+The statistics are organized in different sections that are listed below:
+
+* [Triangulations data](https://github.com/juannavascalvente/Delaunay/wiki/Triangulations-statistics)
