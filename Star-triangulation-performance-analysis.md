@@ -1,6 +1,6 @@
 This algorithm is executed in different steps, as detailed in the algorithm [flow chart](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). This section analyzes each step taking into account the amount of operations to execute and providing an analysis of the resources required to execute it: execution time and memory usage.
 
-The first step finds in the set of points the point whose y-coordinate is the lowest of the set. This requires to look through the set of points, that is, it requires `O(n)`.
+The first step searches the lowest y-coordinate point of the set. This requires to look through the set of points, that is, it requires `O(n)`.
 
 Second step orders the array in ascending angular order. The optimal algorithm to order an array spends (i.e.merge sort) `O(nlogn)`. In this analysis we assume the cost of computing the angle is constant.
 
