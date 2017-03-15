@@ -1,5 +1,7 @@
 The convex hull of a given set of points is the convex polygon that surrounds all points in the set. 
 
+XXXXXXXXXX CONVEX HULL IMAGE XXXXXXXXXXXXXXXXXXx
+
 The convex hull of a given set of points can be computed very efficiently once the triangulation has been computed. In the application there are two type of triangulations and so there are two methods to compute it: using the triangulation computed from star triangulation and using the triangulation obtained from the incremental algorithm. Each method is described below.
 
 More information about the convex hull can be found in [wikipedia](https://en.wikipedia.org/wiki/Convex_hull).
