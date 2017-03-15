@@ -17,7 +17,7 @@ There are several applications of the Delaunay triangulation in real world:
 * Closest point to a given point.
 * Two closest point of a set.
 * Path (list of areas) between two points.
-* [Convex hull](https://github.com/juannavascalvente/Delaunay/wiki/_new).
+* [Convex hull](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-implementation).
 
 Another important feature of a Delaunay triangulation is its relationship with the Voronoi diagram, that is a dual figure of this triangulation. Once computed the Delaunay triangulation it is very easy to obtain the Voronoi diagram.
 
