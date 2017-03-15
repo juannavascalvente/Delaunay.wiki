@@ -1,10 +1,10 @@
-A Delaunay triangulation is a special subdivision of the plane into triangles that fulfill the condition that for every triangle, the circle formed by its three vertex does not encloses any other point of the set. This feature minimizes the angle of the triangles of the triangulation. 
+A Delaunay triangulation is a special subdivision of the plane into triangles that fulfill the condition that for every triangle, the circle formed by its three vertex does not enclose any other point of the set. This triangulation minimizes the angle of the triangles of the triangulation. 
 
-The figure included below illustrates those situations.
+The figure included below illustrates situations with valid and invalid edges:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-The key operation to build this triangulation is to find out if a point lies inside the circumcircle formed by the three vertex of the triangle. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
+The key operation of building a Delaunay triangulation is to find out if an edge is valid or not, to build this triangulation is to find out if a point lies inside the circumcircle formed by the three vertex of the triangle. This operation can be computed efficiently computing a determinant. Given the three points of the triangle A, B and C, and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
 | A<sub>x</sub>      A<sub>y</sub>      (A<sub>x</sub><sup>2</sup> + A<sub>y</sub><sup>2</sup>)      1 | <br />
 | B<sub>x</sub>      B<sub>y</sub>      (B<sub>x</sub><sup>2</sup> + B<sub>y</sub><sup>2</sup>)      1 | <br />
