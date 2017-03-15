@@ -14,6 +14,8 @@ This section lists all the configuration parameters including their meaning, def
 | OUT_VOR_FILE | String | N/A | X | Output path and file Voronoi DCEL data |
 | OUT_GAB_FILE | String | N/A | X | Output path and file Gabriel data |
 | CLOSEST_POINT | Point | N/A | X | Point whose closest point must be located |
+| ORIGIN_POINT | Point | N/A | X | Point whose closest point must be located |
+| DESTINATION_POINT | Point | N/A | X | Point whose closest point must be located |
 | N_ANCHORS | Integer | 1..MAX INT | X | Path and file name that contains flat set of points |
 | MIN_LENGTH_EDGE | Integer | 0..MAX INT | X | Number of anchors |
 | ZOOM | N/A | N/A | N/A | N/A |
