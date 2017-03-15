@@ -9,4 +9,4 @@ This list groups the most important figures that can be computed using this soft
 * Gabriel graph.
 * Faces paths (triangulation and Voronoi)
 
-These sections describe the algorithms and the data structures implemented in them. The analysis of the algorithms and data structures (execution time, memory, etc) can be found in the [statistics section](https://github.com/juannavascalvente/Delaunay/wiki/Statistics-section).
+These sections describe the algorithms and the data structures implemented, and also includes a performance analysis section.
