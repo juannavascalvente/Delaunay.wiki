@@ -2,7 +2,7 @@ A Delaunay triangulation is a special subdivision of the plane into triangles th
 
 The figure included below illustrates situations with valid and invalid edges:
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXX VALID AND INVALID EDGES XXXXXXXXXXXXXXXXXX
 
 The key operation of building a Delaunay triangulation is to check if an edge is valid or not, that is, it is necessary to check if a point lies inside the circumcircle formed by the three vertex of a triangle. This operation can be computed efficiently using a determinant. Given the three points of the triangle (A B C) and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
@@ -10,6 +10,10 @@ The key operation of building a Delaunay triangulation is to check if an edge is
 | B<sub>x</sub>      B<sub>y</sub>      (B<sub>x</sub><sup>2</sup> + B<sub>y</sub><sup>2</sup>)      1 | <br />
 | C<sub>x</sub>      C<sub>y</sub>      (C<sub>x</sub><sup>2</sup> + C<sub>y</sub><sup>2</sup>)      1 | <br />
 | D<sub>x</sub>      D<sub>y</sub>      (D<sub>x</sub><sup>2</sup> + D<sub>y</sub><sup>2</sup>)      1 | <br />
+
+If a point lies inside the circle formed by the three vertex of any triangle it is necessary to _flip_ the edge. Every edge (except edges in the convex hull) is shared by two triangles and when it is flipped it is necessary to modify both triangles, updating the edge origin and destination vertex. This flip process is depicted below:
+
+XXXXXXXXXXXXXXXXXX FLIP OPERATION XXXXXXXXXXXXXXXXXXXXXXX
 
 There are several applications of the Delaunay triangulation in real world:
 
