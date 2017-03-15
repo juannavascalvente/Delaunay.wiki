@@ -25,7 +25,7 @@ There is an entry in the [wikipedia](https://en.wikipedia.org/wiki/Delaunay_tria
 
 **Implementation details**
 
-There are several ways to compute the Delaunay triangulation of a set of points. The first approach would be to create any triangulation and start checking all edges of the triangulation and test if it is a valid Delaunay edge. An edge is a valid Delaunay edge if the two triangles that share the edge are valid Delaunay triangles. A triangle is a valid Delaunay triangle if the circle formed by its three vertex does not enclose any other point of the set. 
+There are several ways to compute the Delaunay triangulation of a set of points. The first approach would be to create any triangulation and start checking all edges of the triangulation and test if it is a valid Delaunay edge. An edge is a valid Delaunay edge if the two triangles that share the edge do not enclose any other point of the set. 
 
 In this software, the initial triangulation computed is a [star triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm). Once computed it starts checking all the edges of the triangulation and _"flipping"_ edges when required. An edge is flipped when it is not a valid Delaunay edge. The performance of this algorithm can be found in this [section](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-performance-analysis) and the amount of [average number of edges flipped](https://github.com/juannavascalvente/Delaunay/wiki/Number-of-flipping-operations-to-build-a-Delaunay-triangulation) required has been also described in this section. More details about the implementation can be found in the Start triangulation section.
 
