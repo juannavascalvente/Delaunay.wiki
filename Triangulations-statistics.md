@@ -2,4 +2,5 @@ There are several statistics that can be obtained from triangulations that can b
 
 * Number of edges in the convex hull
 * [Number of edges flipped](https://github.com/juannavascalvente/Delaunay/wiki/Number-of-flipping-operations-to-build-a-Delaunay-triangulation) to get a Delaunay triangulation from a normal triangulation
+* Average number of edges to flip after point insertion in [incremental Delaunay algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-algorithm-performance).
 
