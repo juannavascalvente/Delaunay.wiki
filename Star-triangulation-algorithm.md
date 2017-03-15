@@ -6,7 +6,7 @@ This algorithm starts searching the bottom most point of the set (lowest y coord
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-Once computed the angles the points are ordered and we obtain an array with points in ascending angular order. Then the initial triangle formed by the bottom most point and the first two points of the array (see figure included below) is built:
+Once computed the angles the points are ordered and we obtain an array with points in ascending angular order. Then the initial triangle formed by the bottom most point and the first two points of the array (see figure included below) is built. Also, those three points are stored in a data structure, a _stack_, because they are need along the triangulation building process:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
