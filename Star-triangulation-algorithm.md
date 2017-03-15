@@ -6,15 +6,17 @@ This algorithm starts searching the bottom most point of the set (lowest y coord
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-Once computed the angles the points are ordered and we obtain an array with points in ascending angular order. Then the initial triangle formed by the bottom most point and the first two points of the array (see figure included below) is built. Also, those three points are stored in a data structure, a _stack_, because they are need along the triangulation building process:
+Once computed the angles the points are ordered and we obtain an array with points in ascending angular order. Then the initial triangle formed by the bottom most point and the first two points of the array (see figure included below) is built. Also, those three points are stored in a data structure, a _stack_, because they are needed along the triangulation building process:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 For every remaining point a new triangle whose vertex are the bottom most point, last inserted point and new point is built. After this point is inserted we can have two scenarios: (a) the insertion of the new point does not modify the current convex hull or (b) the convex hull must be updated.
 
-XXXXXXXXXXXXXXXXXXX (a) XXXXXXXXXXXXXXXXXXXXXXXXXX (b) XXXXXXXXXXXXXXXXXXXXXXXXXX
+First scenario does not require more computations and it only inserts the new point in the stack. 
 
-First scenario does not require more computations, but second requires to build more triangles until the new convex hull is computed. The new inserted point belongs to the convex hull but it modifies the set in such a way that some of the points that belonged to the convex hull are now interior to it. Those points must be removed from the convex hull and new triangles that must be created. This process is depicted below:
+XXXXXXXXXXXXXXXXXX FIRST SCENARIO AND STACK XXXXXXXXXXXXXXXXX
+
+Second requires to build more triangles and it also updates the convex hull of the triangulation. The new point belongs to the convex hull in the new triangulation but it modifies the set in such a way that some of the points that belonged to the convex hull are now interior to it. Those points must be removed from the convex hull, the stack, and new triangles that must be created. This process is depicted below:
 
 XXXXXXXXXXXXXXXXXXXXXXXX REMOVE POINTS FROM CONVEX HULL **************************
 
@@ -22,6 +24,6 @@ The diagram included below shows the mains steps executed in this algorithm:
 
 XXXXXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXX
 
-As explained before, this triangulation is one of the worst triangulations to use as the basis to build a Delaunay triangulation because most of the edges are very long and it is necessary to flip most of them, but the simplicity of the process to build this triangulation has been the criteria to select it.
+As explained before, this triangulation is one of the worst triangulations to use as the basis to build a Delaunay triangulation because most of the edges are very long and it is necessary to flip most of them, but the simplicity of the process to build this triangulation has been the criteria to select it. Also, this triangulation algorithm computes at the same time the convex hull of the triangulation without any extra algorithm.
 
 The performance analysis of this algorithm can be found in this [section](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-performance-analysis).
