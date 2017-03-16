@@ -10,4 +10,4 @@ There are some dependencies that must be installed before compile the software. 
 
 `yum install -y git gcc-c++ mesa-libGLU-devel freeglut-devel`
 
-Once installed those dependencies the application ca be compiled following the instructions included in the [compilation section](https://github.com/juannavascalvente/Delaunay/wiki/Installation/compilation).
+Once installed those dependencies the application ca be compiled following the instructions included in the [compilation section](https://github.com/juannavascalvente/Delaunay/wiki/Installation/#compilation).
