@@ -1,4 +1,4 @@
-The convex hull of a given set of points is the convex polygon that surrounds all points in the set. 
+The convex hull of a given set of points is the convex polygon that encloses all points of the set. 
 
 XXXXXXXXXX CONVEX HULL IMAGE XXXXXXXXXXXXXXXXXXx
 
@@ -22,6 +22,20 @@ So, using this algorithm the convex hull is already computed, so there are no ex
 
 **From incremental Delaunay algorithm**
 
-The incremental Delaunay algorithm does compute the convex hull at the same time it creates the triangulation, but it can be easily obtained once computed the triangulation.
+The incremental Delaunay algorithm does compute the convex hull at the same time it creates the triangulation, but it can be easily obtained once computed the triangulation. 
+
+The incremental algorithm starts computing the triangulation creating a triangle that encloses all other points of the set. In this triangle, only one point is real and other two points are imaginary. So this first point belongs to the convex hull of the set. Once located this point (it is the first point of the set) the convex hull can be computed.
+
+Recalling the incremental triangulation, there are imaginary faces that also exist in the triangulation and all of them are triangles that contain one of the edges of the convex hull. This can be visualized in the image included below:
+
+XXXXXXXXXXXXXXXXXx IMAGINARY FACES FOR CONVEX HULL XXXXXXXXXXXX
+
+Once located the first point it is only necessary to look through the imaginary faces to get all the edges of the convex hull. The total number of faces to look through is the number of edges in the convex hull and the faces are checked until the original point is reached.
+
+### FLOW CHART
+
+The algorithm steps can be visualized in this simple flow chart:
+
+XXXXXXXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXXXXXXXXXXX
 
 Some statistics about the convex hull computations can be found in the [convex hull statistics](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-statistics).
