@@ -20,6 +20,8 @@ Second requires to build more triangles and it also updates the convex hull of t
 
 XXXXXXXXXXXXXXXXXXXXXXXX REMOVE POINTS FROM CONVEX HULL **************************
 
+### Flow chart
+
 The diagram included below shows the mains steps executed in this algorithm:
 
 XXXXXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXX
