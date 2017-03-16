@@ -1,4 +1,4 @@
-This algorithm is one of the possible algorithms that can be used as the basis for the Delaunay triangulation. This algorithm has been selected as it builds a triangulation whose triangles do not fulfill the Delaunay condition because this algorithm tends to created very long edges. An example of this triangulation is given in the image depicted below:
+This algorithm is one of the possible algorithms that can be used as the basis for the Delaunay triangulation. This algorithm has been selected as it builds a triangulation where most of the triangles do not fulfill the Delaunay condition because this algorithm tends to created very long edges. An example of this triangulation is given in the image depicted below:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
