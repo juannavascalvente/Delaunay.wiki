@@ -11,6 +11,7 @@ The list of distributions where the software has been already tested are:
 * Ubuntu 14.04.05
 * Ubuntu 16.04
 * Ubuntu 16.10
+* CentOS 6.8 (64 bits)
 
 As soon as it is tested in any other platform it will be included in the list included above.
 
