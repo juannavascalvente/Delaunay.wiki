@@ -17,7 +17,7 @@ If a point lies inside the circle formed by the three vertex of any triangle it 
 
 XXXXXXXXXXXXXXXXXX FLIP OPERATION XXXXXXXXXXXXXXXXXXXXXXX
 
-The problem arises when having to check if any point of the set lies inside of a given triangle. This would take O(n<sup>2</sup>) to be computed (N triangles and M points). Even worse, if an edge is flipped then new triangles are checked and they must be checked also. How to avoid this problem is detailed when describing the triangulation algorithms.
+The problem arises when having to check if any point of the set lies inside of a given triangle. This would take `O(nm)` to be computed (n triangles and m points). Even worse, if an edge is flipped then new triangles are checked and they must be checked also. How to avoid this problem is detailed when describing the triangulation algorithms.
 
 There are several applications of the Delaunay triangulation in real world:
 
