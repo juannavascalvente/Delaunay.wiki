@@ -4,7 +4,9 @@ The figure included below illustrates situations with valid and invalid edges:
 
 XXXXXXXXXXXX VALID AND INVALID EDGES XXXXXXXXXXXXXXXXXX
 
-The key operation of building a Delaunay triangulation is to check if an edge is valid or not, that is, it is necessary to check if a point lies inside the circumcircle formed by the three vertex of a triangle. This operation can be computed efficiently using a determinant. Given the three points of the triangle (A B C) and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
+The key operation of building a Delaunay triangulation is to check if an edge is valid or not, that is, it is necessary to check for every triangle of the triangulation that there is no point that lies inside the circumcircle formed by every triangle. 
+
+The test in circle operation can be computed efficiently using a determinant. Given the three points of the triangle (A B C) and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
 | A<sub>x</sub>      A<sub>y</sub>      (A<sub>x</sub><sup>2</sup> + A<sub>y</sub><sup>2</sup>)      1 | <br />
 | B<sub>x</sub>      B<sub>y</sub>      (B<sub>x</sub><sup>2</sup> + B<sub>y</sub><sup>2</sup>)      1 | <br />
@@ -14,6 +16,8 @@ The key operation of building a Delaunay triangulation is to check if an edge is
 If a point lies inside the circle formed by the three vertex of any triangle it is necessary to _flip_ the edge. Every edge (except edges in the convex hull) is shared by two triangles and when it is flipped it is necessary to modify both triangles, updating the edge origin and destination vertex. This flip process is depicted below:
 
 XXXXXXXXXXXXXXXXXX FLIP OPERATION XXXXXXXXXXXXXXXXXXXXXXX
+
+The problem arises when having to check if any point of the set lies inside of a given triangle. This would take O(n<sup>2</sup>) to be computed (N triangles and M points). Even worse, if an edge is flipped then new triangles are checked and they must be checked also. How to avoid this problem is detailed when describing the triangulation algorithms.
 
 There are several applications of the Delaunay triangulation in real world:
 
