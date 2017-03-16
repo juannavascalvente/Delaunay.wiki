@@ -52,4 +52,4 @@ To compile the application, move to the `Delaunay` folder and just type `make` i
 
 Once compiled, you will find a `geometric` executable in your folder. To check the compilation has been successfully please type the command `./geometric` and an usage message will be printed.
 
-The installation process has finished at this point. Please, read the user documentation before use the software to fully understand how to use the application. There is a full documentation section that includes an [user manual](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual).
+The installation process has finished at this point. Please, read the user documentation before use the software to fully understand how to use the application. There is a full documentation section that includes an [user manual](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual/#Available distributions).
