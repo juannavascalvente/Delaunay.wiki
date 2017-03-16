@@ -46,7 +46,7 @@ sudo apt-get install git g++ freeglut3-dev
 
 This command install the dependencies in an Ubuntu distro (to check other distributions visit the [other distributions](https://github.com/juannavascalvente/Delaunay/wiki/Other-distributions) link and check the [list of distributions](#Available-distributions) listed above).
 
-### **<a name="compilation">Compilation</a>**
+### **Compilation**
 
 To compile the application, move to the `Delaunay` folder and just type `make` in that directory and the compilation process will start. 
 
