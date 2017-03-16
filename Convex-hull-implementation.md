@@ -38,4 +38,4 @@ The algorithm steps can be visualized in this simple flow chart:
 
 XXXXXXXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXXXXXXXXXXX
 
-Some statistics about the convex hull computations can be found in the [convex hull statistics](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-statistics).
+Some statistics about the convex hull computations and a performance analysis can be found in the [convex hull statistics](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-statistics).
