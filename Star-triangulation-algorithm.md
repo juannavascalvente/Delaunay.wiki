@@ -2,6 +2,8 @@ This algorithm is one of the possible algorithms that can be used as the basis f
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
+### Algorithm steps
+
 This algorithm starts searching the bottom most point of the set (lowest y coordinate). Once found that point, the algorithm orders the points in ascending angular order using the bottom most point as reference. The idea is to compute the angle formed by the two lines: horizontal line that has the y coordinate of the bottom most point and the line from bottom most point to a point in the set. This idea is depicted below:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
