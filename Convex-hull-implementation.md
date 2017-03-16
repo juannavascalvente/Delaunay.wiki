@@ -6,7 +6,7 @@ The convex hull can be very efficiently computed once the triangulation has been
 
 More information about the convex hull can be found in [wikipedia](https://en.wikipedia.org/wiki/Convex_hull).
 
-**From star triangulation**
+### From star triangulation
 
 The convex hull of the star triangulation is computed at the same time the triangulation is computed (see [star triangulation algorithm](https://github.com/juannavascalvente/Delaunay/wiki/Star-triangulation-algorithm)). As described in the algorithm details section, the convex hull must be known at any time a new point is added: once added the point it is necessary to check if the convex hull must be computed again and so it is necessary to keep the convex hull stored in a data structure. 
 
@@ -20,7 +20,7 @@ XXXXXXXXXXXXXXXXX     POP ELEMENTS   XXXXXXXXXXX
 
 So, using this algorithm the convex hull is already computed, so there are no extra computations to execute. The star triangulation algorithm takes O(nlogn) to be computed and so this is the time required to get the convex hull using the star triangulation
 
-**From incremental Delaunay algorithm**
+### From incremental Delaunay algorithm
 
 The incremental Delaunay algorithm does compute the convex hull at the same time it creates the triangulation, but it can be easily obtained once computed the triangulation. 
 
@@ -32,7 +32,7 @@ XXXXXXXXXXXXXXXXXx IMAGINARY FACES FOR CONVEX HULL XXXXXXXXXXXX
 
 Once located the first point it is only necessary to look through the imaginary faces to get all the edges of the convex hull. The total number of faces to look through is the number of edges in the convex hull and the faces are checked until the original point is reached.
 
-### FLOW CHART
+**Flow chart**
 
 The algorithm steps can be visualized in this simple flow chart:
 
