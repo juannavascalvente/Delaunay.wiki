@@ -35,13 +35,13 @@ So, the **first step** of the algorithm is to create this _imaginary_ triangle, 
 
 The last step can modify the current triangulation and it could require to check more edges. The number of edges to be flipped after a point is inserted has been measured and it has been included in the [incremental Delaunay performance](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-algorithm-performance) section.
 
-**Flow chart**
+### Flow chart
 
 The diagram depicted below is the flow chart of the algorithm implemented:
 
 XXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXXXXXX
 
-**Imaginary faces**
+### Imaginary faces
 
 This triangulation starts creating a triangles that has two imaginary points named `P-1` and `P-2`. That means that this first triangle is also an imaginary face. Along the process, when splitting triangles, some of them will be also imaginary as they have one or two of the imaginary points as a vertex. Those faces are imaginary and that means they **do not belong** to the final triangulation, although they are required to locate new points to be inserted.
 
