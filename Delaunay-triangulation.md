@@ -25,7 +25,7 @@ There are several applications of the Delaunay triangulation in real world:
 
 Another important feature of a Delaunay triangulation is its relationship with the Voronoi diagram, that is a dual figure of this triangulation. Once computed the Delaunay triangulation it is very easy to obtain the Voronoi diagram.
 
-There is an entry in the [wikipedia](https://en.wikipedia.org/wiki/Delaunay_triangulation) where you can find more information about the Delaunay triangulation.
+There is an entry in the wikipedia where you can find more information about the [Delaunay triangulation]((https://en.wikipedia.org/wiki/Delaunay_triangulation)).
 
 **Delaunay triangulation algorithms**
 
