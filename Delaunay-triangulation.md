@@ -23,7 +23,7 @@ There are several applications of the Delaunay triangulation in real world:
 
 * Terrain surface reconstruction.
 * Closest point to a given point.
-* Two closest point of a set.
+* Two closest points of a set.
 * Path (list of areas) between two points.
 * [Convex hull](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-implementation).
 
