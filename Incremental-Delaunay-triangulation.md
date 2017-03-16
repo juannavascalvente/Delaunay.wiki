@@ -26,7 +26,7 @@ The algorithm starts creating an imaginary triangle that encloses all other poin
 
 So, the **first step** of the algorithm is to create this _imaginary_ triangle, inserting it as root in the tree and inserting it in the DCEL. 
 
-**Second step **is a loop executed for all the remaining points of the set. This step is executed in several stages:
+**Second step** is a loop executed for all the remaining points of the set. This step is executed in several stages:
 
 * Locate the triangle that encloses the point.
 * Create the three (or four) new triangles.
