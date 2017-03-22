@@ -29,4 +29,4 @@ The algorithms are introduced and some low level implementation details are give
 
 **Statistics and performance**
 
-This section includes [statistics and performance](https://github.com/juannavascalvente/Delaunay/wiki/Statistics-section) of the algorithms and data structures implemented in this software. In order to compare two algorithms it is necessary to provide some metrics about the execution time, memory usage and other resources consumption.
+This section includes [statistics and performance](https://github.com/juannavascalvente/Delaunay/wiki/Statistics-and-performance) of the algorithms and data structures implemented in this software. In order to compare two algorithms it is necessary to provide some metrics about the execution time, memory usage and other resources consumption.
