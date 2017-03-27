@@ -22,7 +22,7 @@ If you want to contribute to the development of this application please feel fre
 
 **Implementation details**
 
-This [section](https://github.com/juannavascalvente/Delaunay/wiki/Implementation-details) describes the most important implementation details of the software. It includes the description of the algorithms and data structures used to build triangulation and other figures.
+This section describes the most important [implementation details](https://github.com/juannavascalvente/Delaunay/wiki/Implementation-details) of the software. It includes the description of the algorithms and data structures used to build triangulation and other figures.
 
 The algorithms are introduced and some low level implementation details are given. In some cases diagrams are presented to help understanding the algorithm steps and some other cases a pseudo-code has been included.
 
