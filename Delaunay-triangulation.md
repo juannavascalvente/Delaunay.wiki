@@ -2,9 +2,9 @@ A Delaunay triangulation is a special subdivision of the plane into triangles th
 
 The figure included below illustrates situations with valid and invalid edges:
 
-XXXXXXXXXXXX VALID AND INVALID EDGES XXXXXXXXXXXXXXXXXX
+![Valid and invalid Delaunay edges](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Delaunay_Edges.png)
 
-The key operation of building a Delaunay triangulation is to check if an edge is valid or not, that is, it is necessary to check for every triangle of the triangulation that there is no point that lies inside the circumcircle formed by every triangle. 
+The key operation of building a Delaunay triangulation is to check if an edge is valid or not, that is, once the triangulation has been built it is necessary to check for every triangle of the triangulation that there is no point that lies inside the circumcircle formed by every triangle. 
 
 The test in circle operation can be computed efficiently using a determinant. Given the three points of the triangle (A B C) and the point to test D, the point lies inside the circle formed by A,B and C if this determinant is positive:
 
