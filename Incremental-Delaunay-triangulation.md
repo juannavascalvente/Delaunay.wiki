@@ -14,11 +14,11 @@ To be able to efficiently find the triangle that encloses the point to add a new
 
 Before continue it is necessary to describe the information stored in the tree. Every node stores the information of one of the triangles built during the process and it also stores information about the triangles it has been splitted into. Root node stores the information of the first triangle, that encloses all other points in the set. When the second point is inserted, the triangle is splitted into three new triangles and three new nodes are inserted in the three, each storing one of the new triangles. The insertion of new nodes is graphically described below:
 
-![Tree insertion](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertion.png)
+![Tree insertion](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertion.jpeg)
 
 So the tree is updated after every point is added, creating 3 new triangles in the basic case. There is a degenerate case: the point inserted is collinear to an edge of the triangulation. If a new point is collinear then two triangles must be updated, each one generating two new triangles. The tree must be updated creating two new children nodes for each node that stored each of the triangles that shared the edge where the point is collinear. This degenerate case is depicted below:
 
-![Tree insertion degenerate case](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertionDegenerate.png)
+![Tree insertion degenerate case](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertionDegenerate.jpeg)
 
 ### Algorithm steps
 
