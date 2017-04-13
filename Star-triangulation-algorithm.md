@@ -26,7 +26,7 @@ Second requires to build more triangles and it also updates the convex hull of t
 
 The diagram included below shows the mains steps executed in this algorithm:
 
-![Flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Star_FlowChart.jpg)
+![Flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Star_FlowChart.jpeg)
 
 As explained before, this triangulation is one of the worst triangulations to use as the basis to build a Delaunay triangulation because most of the edges are very long and it is necessary to flip most of them, but the simplicity of the process to build this triangulation has been the criteria to select it. Also, this triangulation algorithm computes at the same time the convex hull of the triangulation without any extra algorithm.
 
