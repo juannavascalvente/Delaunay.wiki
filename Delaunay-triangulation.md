@@ -15,9 +15,9 @@ The test in circle operation can be computed efficiently using a determinant. Gi
 
 If a point lies inside the circle formed by the three vertex of any triangle it is necessary to _flip_ the edge. Every edge (except edges in the convex hull) is shared by two triangles and when it is flipped it is necessary to modify both triangles, updating the edge origin and destination vertex. This flip process is depicted below:
 
-XXXXXXXXXXXXXXXXXX FLIP OPERATION XXXXXXXXXXXXXXXXXXXXXXX
+![Flip operation](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Delaunay_Flip.png)
 
-The problem arises when having to check if any point of the set lies inside of a given triangle. This would take `O(nm)` to be computed (_n_ triangles and _m_ points). Even worse, if an edge is flipped then new triangles are checked and they must be checked also. How to avoid this problem is detailed when describing the triangulation algorithms.
+The problem arises when having to check if any point of the set lies inside of a given triangle. This would take `O(nm)` to be computed (_n_ triangles and _m_ points). Even worse, if an edge is flipped then new triangles are created and they must be checked also. How to avoid this problem is detailed when describing the triangulation algorithms.
 
 There are several applications of the Delaunay triangulation in real world:
 
