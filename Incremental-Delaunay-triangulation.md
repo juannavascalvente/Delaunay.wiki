@@ -1,12 +1,12 @@
-The incremental Delaunay triangulation computes the triangulation starting with a initial triangle with three points of the triangulation and then adding the remaining points, updating the triangulation if any of the created edges is not valid. After adding a new point to the triangulation, new triangles are created and it must be checked if those triangles fulfill the Delaunay triangulation conditions; if they do then it continues inserting the next point; if not, it is necessary to flip some edges of the triangulation and then continue with the next point. 
+The incremental Delaunay triangulation computes the triangulation starting with a initial triangle with three points of the triangulation and then adding the remaining points, updating the triangulation if any of the created edges are not valid. After adding a new point to the triangulation, new triangles are created and it is necessary to check if those new triangles fulfill the Delaunay triangulation conditions; if they do, then it continues inserting the next point; if not, it is necessary to flip some edges of the triangulation and then continue with the next point. 
 
 For every new point to insert the algorithm must find the triangle that encloses this new point, split the triangle into 3 (or 4) new triangles and then check if any of the new edges of the new triangles must be flipped. The split triangle operation is depicted below: if a new point is inserted and it falls into any of the existing triangles then this triangle is splitted into three triangles. 
 
-XXXXXXXXXXXXX SPLIT 3 XXXXXXXXXXXXXX 
+![Split 3 triangles](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_Split3.png)
 
 There is a degenerate case: if the point inserted is collinear to any of the edges then two triangles are splitted into two new, given 4 new triangles as output. This split operation is illustrated as follows:
 
-XXXXXXXXXXXXX SPLIT 4 XXXXXXXXXXXXXX
+![Split 4 triangles](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_Split4.png)
 
 The keys of the algorithm performance is (1) the location of the triangle that encloses the new point and (2) the number of edges to flip after new triangles are created. 
 
@@ -14,11 +14,11 @@ To be able to efficiently find the triangle that encloses the point to add a new
 
 Before continue it is necessary to describe the information stored in the tree. Every node stores the information of one of the triangles built during the process and it also stores information about the triangles it has been splitted into. Root node stores the information of the first triangle, that encloses all other points in the set. When the second point is inserted, the triangle is splitted into three new triangles and three new nodes are inserted in the three, each storing one of the new triangles. The insertion of new nodes is graphically described below:
 
-XXXXXXXXXXX UPDATE TREE 3 TRIANGLES XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXx
+![Tree insertion](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertion.png)
 
 So the tree is updated after every point is added, creating 3 new triangles in the basic case. There is a degenerate case: the point inserted is collinear to an edge of the triangulation. If a new point is collinear then two triangles must be updated, each one generating two new triangles. The tree must be updated creating two new children nodes for each node that stored each of the triangles that shared the edge where the point is collinear. This degenerate case is depicted below:
 
-XXXXXXXXXXX UPDATE TREE 4 TRIANGLES XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXx
+![Tree insertion degenerate case](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_TreeInsertionDegenerate.png)
 
 ### Algorithm steps
 
