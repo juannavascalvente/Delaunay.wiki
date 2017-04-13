@@ -12,7 +12,7 @@ Once computed the angles the points are ordered and we obtain an array with poin
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-For every remaining point a new triangle whose vertex are the bottom most point, last inserted point and new point is built. After this point is inserted we can have two scenarios: (a) the insertion of the new point does not modify the current convex hull or (b) the convex hull must be updated.
+For every remaining point a new triangle is built whose vertex are the bottom most point, last inserted point and new point. After this point is inserted we can have two scenarios: (a) the insertion of the new point does not modify the current convex hull or (b) the convex hull must be updated.
 
 First scenario does not require more computations and it only inserts the new point in the stack. 
 
