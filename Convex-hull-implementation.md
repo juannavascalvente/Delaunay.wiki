@@ -12,11 +12,11 @@ The convex hull of the star triangulation is computed at the same time the trian
 
 When the algorithm starts, the three vertex of the initial triangle are the convex hull of the set and they are stored in a stack data structure. If a new point is added and it does not change the convex hull, then it is also stored in the stack. This scenario is depicted below:
 
-XXXXXXXXXXXXXXXXX    NEW POINT IN CONXEX HULL     XXXXXXXXXX
+![Add new point convex hull](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/ConvexHull_Star_1.png)
 
 But some points can change the convex hull after they are inserted. If so, the algorithm pops elements from the stack until the new convex hull is computed, and the new point is then inserted in the convex hull. This situation is shown in this figure:
 
-XXXXXXXXXXXXXXXXX     POP ELEMENTS   XXXXXXXXXXX
+![Pop point from convex hull](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/ConvexHull_Star_2.png)
 
 So, using this algorithm the convex hull is already computed, so there are no extra computations to execute. The star triangulation algorithm takes O(nlogn) to be computed and so this is the time required to get the convex hull using the star triangulation
 
