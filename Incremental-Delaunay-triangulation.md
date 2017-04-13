@@ -47,6 +47,6 @@ This triangulation starts creating a triangles that has two imaginary points nam
 
 The image included below illustrates a triangulation with those imaginary points and some imaginary faces:
 
-XXXXXXXXXXXXXXXX IMAGINARY FACES XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Imaginary faces](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_ImaginaryFaces.jpeg)
 
 Once computed the triangulation, if the triangulation is used to compute any figure (convex hull, Voronoi diagram or even the triangulation) those imaginary faces must be taken into account to build them but not be used as real triangles.
