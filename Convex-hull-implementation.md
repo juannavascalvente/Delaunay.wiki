@@ -40,6 +40,6 @@ The total number of faces to look through is the number of edges in the convex h
 
 The algorithm steps can be visualized in this simple flow chart:
 
-XXXXXXXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXXXXXXXXXXX
+![Incremental convex hull flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_ConvexHull_FlowChart.jpeg)
 
 Some statistics about the convex hull computations and a performance analysis can be found in the [convex hull statistics](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-statistics).
