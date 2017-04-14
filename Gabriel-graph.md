@@ -5,3 +5,5 @@ The Gabriel graph is a subgraph of the Delaunay triangulation where some edges a
 The image included below shows a Delaunay triangulation (red edges) and a Gabriel graph (green edges) overlapping the triangulation:
 
 ![Gabriel graph](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Gabriel_Graph.png)
+
+### Algorithm description
