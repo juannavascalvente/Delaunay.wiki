@@ -3,3 +3,4 @@ This section provides analysis of the algorithms and data structures used in thi
 The statistics are organized in different sections that are listed below:
 
 * [Triangulations data](https://github.com/juannavascalvente/Delaunay/wiki/Triangulations-statistics)
+* [Voronoi analysis](https://github.com/juannavascalvente/Delaunay/wiki/Voronoi-analysis)
