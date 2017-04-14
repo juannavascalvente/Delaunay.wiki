@@ -28,7 +28,7 @@ The incremental algorithm starts computing the triangulation creating a triangle
 
 Recalling the incremental triangulation, there are imaginary faces that also exist in the triangulation and all of them are triangles that contain one of the edges of the convex hull. This can be visualized in the image included below:
 
-XXXXXXXXXXXXXXXXX IMAGINARY FACES FOR CONVEX HULL XXXXXXXXXXXX
+![Imaginary faces](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_ImaginaryFaces.jpeg)
 
 Once located the first edge of the convex hull it is only necessary to look through the imaginary faces to get the remaining edges of the convex hull. Using the first edge of the convex hull, that belongs to an imaginary face, it is only necessary to go through the face retrieving previous and twin edges in the faces to get the next edge. This is described in the image included below:
 
