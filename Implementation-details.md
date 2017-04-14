@@ -6,7 +6,7 @@ This list groups the most important figures that can be computed using this soft
 * [Delaunay triangulation](https://github.com/juannavascalvente/Delaunay/wiki/Delaunay-triangulation)
 * [Convex hull](https://github.com/juannavascalvente/Delaunay/wiki/Convex-hull-implementation)
 * [Voronoi diagram](https://github.com/juannavascalvente/Delaunay/wiki/Voronoi-diagram)
-* Gabriel graph.
+* [Gabriel graph](https://github.com/juannavascalvente/Delaunay/wiki/Gabriel-graph)
 * Faces paths (triangulation and Voronoi)
 
 These sections describe the algorithms and the data structures implemented, and also includes a performance analysis section.
