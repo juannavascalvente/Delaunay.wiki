@@ -23,7 +23,17 @@ The Voronoi area can be computed using two different triangulation as the initia
 
 ### From incremental algorithm 
 
-The incremental algorithm has built imaginary faces along the building process. As detailed above, the circumcentres of every face must be computed and this is the first step in this algorithm: every non imaginary face is processed recovering the three points of every triangle and building the circle that passes through the three points.
+The incremental algorithm has built imaginary faces along the building process. As detailed above, the circumcentres of every face must be computed and this is the first step in this algorithm: every non imaginary face is processed recovering the three points of every triangle and building the circle that passes through the three points. All points are stored in an array in such a way that every computed point corresponds to a triangle, that is, a face of the DCEL.
 
-Once computed the centres, the second step of the algorithm lies in building the polygons that encloses any single point of the triangulation.
+Once computed the centres, the second step of the algorithm lies in building the polygons that encloses any single point of the triangulation. This step is executed as follows: first a point of the set is selected. Then polygon that encloses this point is formed by the circumcentres of the triangles that share this point as a vertex. So, it is only necessary to recover every triangle where this point is a vertex and connect those edges. The set of faces to recover are depicted in the image included below:
+
+![Faces to parse](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Voronoi_FacesToParse.jpeg)
+
+The key is how to obtain the triangles that share this vertex in an efficient way. Again the DCEL helps us using twin and previous edges. First, an edge departing from this vertex is recovered (accessing the point data that contains an edge departing from that point). The face where this edge falls into is recovered also from the DCEL and this is the first point of the polygon. To determine the next face it is only necessary to recover the twin edge of the previous edge of the current edge. This process is repeated until the initial edge is processed again. This figure illustrates how the edges are recovered:
+
+![Parsing process](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Voronoi_FacesParsing.jpeg)
+
+As described above, first it is necessary to compute all triangles circumcentres, that takes O(n) being n the number of faces of the triangulation. Then, for every point of the set it is necessary to process all faces that share this edge. The average number of faces that share a vertex in a Delaunay triangulation has been measured and can be found in the Voronoi XXXXXXXXXXXXXXXXXX performance section, but to estimate the complexity we can consider it as constant. This process is executed for every single point of the triangulation, that is, O(m) where m is the number of points of the triangulation. So, to resume, the complexity of this algorithm is O(n+m).
+
+The flowchart of this algorithm is included below:
 
