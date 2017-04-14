@@ -37,6 +37,10 @@ So, the **first step** of the algorithm is to create this _imaginary_ triangle, 
 
 The last step can modify the current triangulation and it could require to check more edges. The number of edges to be flipped after a point is inserted has been measured and it has been included in the [incremental Delaunay performance](https://github.com/juannavascalvente/Delaunay/wiki/Incremental-Delaunay-algorithm-performance) section.
 
+The image included below illustrates the three first insertions in the triangulation. As can be show, before there are three real points in the triangulation there are several triangles, but only one of them is a real triangle (the update of the tree structure is also included). The only real faces is face number 5, and the remaining faces are all imaginary faces.
+
+![First insertions](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_ImaginaryFaces_FirstInsertions.jpeg)
+
 ### Flow chart
 
 The diagram depicted below is the flow chart of the algorithm implemented:
