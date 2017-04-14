@@ -37,3 +37,4 @@ As described above, first it is necessary to compute all triangles circumcentres
 
 The flowchart of this algorithm is included below:
 
+![Voronoi diagram flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Voronoi_FlowChart.jpeg)
