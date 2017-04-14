@@ -24,12 +24,14 @@ So the tree is updated after every point is added, creating 3 new triangles in t
 
 The algorithm starts creating an imaginary triangle that encloses all other points of the set. One of the tricks of this algorithm is that this triangle is composed of two _imaginary_ points. The only real point in this initial triangle is the highest point of the set in lexicographic order. A point (x,y) is higher than other (u,v) in lexicographic order if if either `x < u` or both `x = u` and `y < v` (see more details in [wikipedia](https://en.wikipedia.org/wiki/Lexicographic_order_topology_on_the_unit_square)). This initial triangle is also inserted as the root node of the tree data structure.
 
-So, the **first step** of the algorithm is to create this _imaginary_ triangle, inserting it as root in the tree and inserting it in the DCEL. 
+So, the **first step** of the algorithm is to create this _imaginary_ triangle, inserting it as root in the tree and inserting it in the DCEL. This imaginary triangle idea is depicted below:
+
+![Incremental Delaunay initial triangle](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_InitialTriangle.jpeg)
 
 **Second step** is a loop executed for all the remaining points of the set. This step is executed in several stages:
 
 * Locate the triangle that encloses the point.
-* Create the three (or four) new triangles.
+* Create three (or four) new triangles.
 * Update the DCEL and the tree with the new triangles.
 * Check if any edge is not a Delaunay edge and flip it if not.
 
@@ -39,7 +41,7 @@ The last step can modify the current triangulation and it could require to check
 
 The diagram depicted below is the flow chart of the algorithm implemented:
 
-XXXXXXXXXXXXXX FLOW CHART XXXXXXXXXXXXXXXXXXXX
+![Incremental Delaunay flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_FlowChart.jpeg)
 
 ### Imaginary faces
 
