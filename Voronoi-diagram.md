@@ -17,6 +17,6 @@ As defined above, the Voronoi diagram is formed by a set of areas that determine
 
 The Voronoi area can be computed using two different triangulation as the initial figure: using a Delaunay triangulation built from the star triangulation, or using a Delaunay triangulation built using the Incremental algorithm. Any of those algorithms builds the same Voronoi diagram, but the algorithms are different (mainly because of the imaginary faces of the incremental algorithm). Both algorithsm are detailed below.
 
-# From star triangulation
+### From star triangulation
 
-# From incremental algorithm 
+### From incremental algorithm 
