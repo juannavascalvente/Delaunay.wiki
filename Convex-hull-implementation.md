@@ -38,6 +38,8 @@ The total number of faces to look through is the number of edges in the convex h
 
 **Flow chart**
 
+The algorithm first gets the first edge of the convex hull and inserts it in a queue. Then it iterates through the imaginary faces getting edges in this sequence: the previous edge of the current edge, then twin edge, and finally the previous edge. The last edge also belongs to the convex hull and is also inserted in the queue. This process is repeated until the first edge is found again.
+
 The algorithm steps can be visualized in this simple flow chart:
 
 ![Incremental convex hull flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_ConvexHull_FlowChart.jpeg)
