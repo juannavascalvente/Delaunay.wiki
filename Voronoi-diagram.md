@@ -11,17 +11,13 @@ There are several applications of the Voronoi diagram in real world:
 
 More details about the Voronoi diagram can be found in this [link](https://en.wikipedia.org/wiki/Voronoi_diagram) in the wikipedia.
 
-## Voronoi algorithms
+## Voronoi algorithm
 
 As defined above, the Voronoi diagram is formed by a set of areas that determines the portion of the plane where all points are closer to the seed region point than to any other point of the plane. So, a Voronoi diagram has an area for every point of the set.
 
 Every Voronoi face is a closed polygon whose centre is a point of the Delaunay triangulation set. The points of such polygons are the circumcentres of every triangle of the Delaunay triangulation, that before the Voronoi algorithm starts are unknown, and so they must be computed along the process.
 
-The Voronoi area can be computed using two different triangulation as the initial figure: using a Delaunay triangulation built from the star triangulation, or using a Delaunay triangulation built using the Incremental algorithm. Any of those algorithms builds the same Voronoi diagram, but the algorithms are different (mainly because of the imaginary faces of the incremental algorithm). Both algorithsm are detailed below.
-
-### From star triangulation
-
-### From incremental algorithm 
+The Voronoi area can be computed using two different triangulation as the initial figure: using a Delaunay triangulation built from the star triangulation, or using a Delaunay triangulation built using the Incremental algorithm. Any of those algorithms builds the same Voronoi diagram. Both algorithms are not equal because the incremental algorithm creates imaginary faces, but the basic idea for the algorithm is the same and it is detailed in next paragraphs using the incremental Delaunay triangulation.
 
 The incremental algorithm has built imaginary faces along the building process. As detailed above, the circumcentres of every face must be computed and this is the first step in this algorithm: every non imaginary face is processed recovering the three points of every triangle and building the circle that passes through the three points. All points are stored in an array in such a way that every computed point corresponds to a triangle, that is, a face of the DCEL.
 
