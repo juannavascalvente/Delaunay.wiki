@@ -14,5 +14,5 @@ The number of computations per edge can be reduced once the Delaunay triangulati
 
 The idea behind this check is described as follows. The extreme points of the segment XXXXX PENDING XXXXXX
 
-A further analysis of the algorithm can be found in the .[Gabriel graph analysis](https://github.com/juannavascalvente/Delaunay/wiki/Gabriel-graph-analysis).
+A further analysis of the algorithm can be found in the [Gabriel graph analysis](https://github.com/juannavascalvente/Delaunay/wiki/Gabriel-graph-analysis).
 
