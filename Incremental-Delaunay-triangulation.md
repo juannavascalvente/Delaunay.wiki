@@ -1,16 +1,18 @@
-The incremental Delaunay triangulation computes the triangulation starting with a initial triangle with three points of the triangulation and then adding the remaining points, updating the triangulation if any of the created edges are not valid. After adding a new point to the triangulation, new triangles are created and it is necessary to check if those new triangles fulfill the Delaunay triangulation conditions; if they do, then it continues inserting the next point; if not, it is necessary to flip some edges of the triangulation and then continue with the next point. 
+The incremental Delaunay triangulation computes the triangulation building an initial triangle with three points of the triangulation and then adding the remaining points. When adding a new point new triangles are created and it is necessary to check if those new triangles fulfill the Delaunay triangulation conditions; if they do, then it continues inserting the next point; if not, it is necessary to flip some edges of the triangulation and then continue with the next point. 
 
-For every new point to insert the algorithm must find the triangle that encloses this new point, split the triangle into 3 (or 4) new triangles and then check if any of the new edges of the new triangles must be flipped. The split triangle operation is depicted below: if a new point is inserted and it falls into any of the existing triangles then this triangle is splitted into three triangles. 
+For every new point to insert, the algorithm finds the triangle that encloses this new point, splits the triangle into 3 (or 4) new triangles and then check if any of the new edges must be flipped. The split triangle operation is depicted below: if a new point is inserted and it falls into any of the existing triangles then this triangle is splitted into three triangles. 
 
 ![Split 3 triangles](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_Split3.png)
 
-There is a degenerate case: if the point inserted is collinear to any of the edges then two triangles are splitted into two new, given 4 new triangles as output. This split operation is illustrated as follows:
+There is a degenerate case: if the point inserted is collinear to any of the edges then two triangles are splitted into two new, so creating 4 new triangles. This split operation is illustrated as follows:
 
 ![Split 4 triangles](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Incremental_Split4.png)
 
 The keys of the algorithm performance is (1) the location of the triangle that encloses the new point and (2) the number of edges to flip after new triangles are created. 
 
-To be able to efficiently find the triangle that encloses the point to add a new data structure has been used, **a tree**. So, in this algorithm there are two data structures to maintain: the DCEL that stores the triangles and the tree that stores the all triangles built during the process (and not only the final triangles of the triangulation). 
+To be able to efficiently solver first issue, find the triangle that encloses the point to add, a new data structure is used, **a tree**. When a new point is inserted, the triangle that encloses the point is found and the node in the tree that stores the triangle is updated holding new children nodes that stores the new triangles.
+
+So, in this algorithm there are two data structures to maintain: the DCEL that stores the triangulation and the tree that stores the all triangles built during the process (and not only the final triangles of the triangulation). 
 
 Before continue it is necessary to describe the information stored in the tree. Every node stores the information of one of the triangles built during the process and it also stores information about the triangles it has been splitted into. Root node stores the information of the first triangle, that encloses all other points in the set. When the second point is inserted, the triangle is splitted into three new triangles and three new nodes are inserted in the three, each storing one of the new triangles. The insertion of new nodes is graphically described below:
 
