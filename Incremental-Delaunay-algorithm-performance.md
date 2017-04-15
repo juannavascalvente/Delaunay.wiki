@@ -1,6 +1,10 @@
 ### Complexity analysis
 
-The algorithm first searches for the highest lexicographical point of the set, that takes O(n), being n the number of points of the set. Then, for every point in the set it searches in the tree to locate the triangle that encloses 
+The algorithm first searches for the highest lexicographical point of the set, that takes `O(n)`, being n the number of points of the set. Then, for every point in the set it searches in the tree to locate the triangle that encloses the point. The data structure that is analyzed is a tree that, if it is well balanced, would take `O(logm)` to find the triangle, being m the number of triangles created along the algorithm execution (not only real triangles). Once located, the algorithm updates the tree creating new children nodes, updating the DCEL. When the new triangles are created it is necessary to check if the new edges fulfill the Delaunay conditions. The XXXXXXXXXXXXXXXX average number of edges flipped XXXXXXXXXXXXXXXX when a new point is inserted has been measured, but compared to the number of points in the DCEL we can assume it as constant.
+
+The algorithm so takes `O(n)` to find highest point, and for every point it takes `O(logm)`, that is `O(nlogm)`. To resume, it takes `O(n) + O(nlogm)` ~ **O(nlogm)**.
+
+This analysis assumes the tree is well balanced. In a random set of points this can be a good assumption, but it there is also another issue to take into account. When creating new triangles it is necessary to check id the new edges are valid. If not then edges are flipped and new nodes are created, increasing the tree depth **(PENDING TO BE ANALYZED)**.
 
 ### Execution time analysis
 
