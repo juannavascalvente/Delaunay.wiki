@@ -18,7 +18,7 @@ But some points can change the convex hull after they are inserted. If so, the a
 
 ![Pop point from convex hull](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/ConvexHull_Star_2.png)
 
-So, using this algorithm the convex hull is already computed, so there are no extra computations to execute. The star triangulation algorithm takes O(nlogn) to be computed and so this is the time required to get the convex hull using the star triangulation
+So, using this algorithm the convex hull is already computed, so there are no extra computations to execute. The star triangulation algorithm takes `O(nlogn)` to be computed and so this is the time required to get the convex hull using the star triangulation
 
 ### From incremental Delaunay algorithm
 
