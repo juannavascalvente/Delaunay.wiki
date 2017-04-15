@@ -29,7 +29,7 @@ The key is how to obtain the triangles that share this vertex in an efficient wa
 
 ![Parsing process](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Voronoi_FacesParsing.jpeg)
 
-As described above, first it is necessary to compute all triangles circumcentres, that takes O(n) being n the number of faces of the triangulation. Then, for every point of the set it is necessary to process all faces that share this edge. The average number of faces that share a vertex in a Delaunay triangulation has been measured and can be found in the [Voronoi analysis](https://github.com/juannavascalvente/Delaunay/wiki/Voronoi-analysis) section, but to estimate the complexity we can consider it as constant. This process is executed for every single point of the triangulation, that is, O(m) where m is the number of points of the triangulation. So, to resume, the complexity of this algorithm is O(n+m).
+### Flow chart
 
 The flowchart of this algorithm is included below:
 
