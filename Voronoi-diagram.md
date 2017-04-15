@@ -34,3 +34,5 @@ The key is how to obtain the triangles that share this vertex in an efficient wa
 The flowchart of this algorithm is included below:
 
 ![Voronoi diagram flow chart](https://github.com/juannavascalvente/Delaunay/blob/master/doc/images/Voronoi_FlowChart.jpeg)
+
+A deep analysis of the algorithm performance and some statistics can be found in the [Voronoi analysis](https://github.com/juannavascalvente/Delaunay/wiki/Voronoi-analysis) section.
