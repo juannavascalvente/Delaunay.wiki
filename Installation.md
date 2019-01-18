@@ -43,6 +43,11 @@ To install all required dependencies just executed the following commands (git w
 sudo apt-get update
 sudo apt-get install build-essential
 sudo apt-get install git g++ freeglut3-dev
+```
+
+Install google test:
+
+```
 sudo apt-get install libgtest-dev
 sudo apt-get install cmake # install cmake
 cd /usr/src/gtest
