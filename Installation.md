@@ -41,8 +41,7 @@ To install all required dependencies just executed the following commands (git w
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential
-sudo apt-get install git g++ freeglut3-dev
+udo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
 ```
 
 Install google test:
