@@ -59,8 +59,6 @@ This command install the dependencies in an Ubuntu distro (to check other distri
 
 ### **Compilation**
 
-To compile the application, move to the `Delaunay` folder and just type `make` in that directory and the compilation process will start. 
-
-Once compiled, you will find a `geometric` executable in your folder. To check the compilation has been successfully please type the command `./geometric` and an usage message will be printed.
+There is a CMakeLists.txt file that compiles the application.
 
 The installation process has finished at this point. Please, read the user documentation before use the software to fully understand how to use the application. There is a full [documentation section](https://github.com/juannavascalvente/Delaunay/wiki/User-Manual) that includes an user manual.
