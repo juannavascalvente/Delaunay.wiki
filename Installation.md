@@ -11,6 +11,8 @@ The list of distributions where the software has been already tested are:
 * Ubuntu 14.04.05
 * Ubuntu 16.04
 * Ubuntu 16.10
+* Ubuntu 18.04
+* Ubuntu 19.10
 * CentOS 6.8 (64 bits)
 * Fedora 25
 
