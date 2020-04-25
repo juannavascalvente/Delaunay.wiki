@@ -43,7 +43,7 @@ To install all required dependencies just executed the following commands (git w
 
 ```
 sudo apt-get update
-udo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
+sudo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
 ```
 
 Install google test:
